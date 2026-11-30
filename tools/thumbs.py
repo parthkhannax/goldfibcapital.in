@@ -1,4 +1,4 @@
-"""Small SVG card thumbnails for the research library index (Proflex-style chart motifs).
+"""Small SVG card thumbnails for the research library index.
 
 Each article gets a dedicated, visually distinct chart motif from THUMBS by slug.
 Thumbnails are decorative: aria-hidden, no data claims, rendered in SVG with zero JS.

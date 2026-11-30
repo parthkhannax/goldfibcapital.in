@@ -1,11 +1,10 @@
 /* ==========================================================================
-   Goldfib Capital · Master Institutional Design System (Bright Proflex Theme)
-   Colors & Style from Proflex Infographics Skill
+   Goldfib Capital · Master Institutional Design System
    Headings: 'Playfair Display' · Body: 'Inter' · Monospace: 'JetBrains Mono'
    ========================================================================== */
 
 :root {
-  /* Proflex Infographics Core Tokens */
+  /* Core Tokens */
   --dark: #141c25;
   --gold: #c9a961;
   --goldl: #a68a3e;
@@ -744,7 +743,7 @@ tr:hover td {
   line-height: 1.5;
 }
 
-/* Stats Callout Grid (Proflex Style) */
+/* Stats Callout Grid */
 .stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
@@ -791,7 +790,7 @@ tr:hover td {
 }
 
 /* ==========================================================================
-   Call-to-Action Boxes (Proflex Dark Market Position Strip)
+   Call-to-Action Boxes
    ========================================================================== */
 .cta {
   background: var(--dark);

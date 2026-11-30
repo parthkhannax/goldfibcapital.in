@@ -14,7 +14,6 @@ Every article is one Markdown file in `content/blog/<slug>.md`. `python3 tools/b
 - Read `content/blog/*.md` front matter first. No duplicate angles; each article must answer one
   question a buyer (family office CIO, investment team, analyst) actually types into Google or asks an AI.
 - India-specific: SEBI, NSE/BSE, Indian filings, ₹ lakh/crore, Indian tax rules.
-- Reference material (Proflex, Embark) sets the quality bar only. Never copy it; take a different angle.
 - Assign one `cluster` from `CLUSTERS` in `tools/build.py` (`research`, `automation`, `family-office`,
   `talent`). Adding a cluster means editing `CLUSTERS` there.
 
