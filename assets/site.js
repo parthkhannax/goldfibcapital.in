@@ -49,8 +49,9 @@
   window.addEventListener('scroll', handleScroll, { passive: true });
   handleScroll();
 
-  // 2. Library Instant Search, Topic & Level Filtering
+  // 2. Library Instant Search, Topic & Level Filtering + Sorting
   var searchInput = document.getElementById('lib-q');
+  var sortSelect = document.getElementById('lib-sort');
   var pillButtons = $$('.pill[data-filter]');
   var levelButtons = $$('.lv[data-level]');
   var clusters = $$('.cluster');
@@ -60,6 +61,48 @@
 
   var currentTopic = 'all';
   var currentLevel = 'all';
+
+  function sortClusterCards(mode) {
+    clusters.forEach(function (cluster) {
+      var grid = cluster.querySelector('.card-grid');
+      if (!grid) return;
+      var cards = $$('.card', grid);
+      cards.sort(function (a, b) {
+        if (mode === 'newest') {
+          var da = a.getAttribute('data-date') || '';
+          var db = b.getAttribute('data-date') || '';
+          if (db !== da) return db.localeCompare(da);
+        } else if (mode === 'words') {
+          var wa = parseInt(a.getAttribute('data-words') || '0', 10);
+          var wb = parseInt(b.getAttribute('data-words') || '0', 10);
+          if (wb !== wa) return wb - wa;
+        } else if (mode === 'alpha') {
+          return (a.getAttribute('data-title') || '').localeCompare(b.getAttribute('data-title') || '');
+        } else {
+          var pa = parseInt(a.getAttribute('data-pillar') || '0', 10);
+          var pb = parseInt(b.getAttribute('data-pillar') || '0', 10);
+          if (pb !== pa) return pb - pa;
+          var la = parseInt(a.getAttribute('data-lv-rank') || '1', 10);
+          var lb = parseInt(b.getAttribute('data-lv-rank') || '1', 10);
+          if (la !== lb) return la - lb;
+        }
+        return (a.getAttribute('data-title') || '').localeCompare(b.getAttribute('data-title') || '');
+      });
+      cards.forEach(function (c) { grid.appendChild(c); });
+    });
+  }
+
+  function syncUrlState() {
+    if (!window.history || !window.history.replaceState || !clusters.length) return;
+    var params = new URLSearchParams(window.location.search);
+    if (currentTopic !== 'all') params.set('topic', currentTopic); else params.delete('topic');
+    if (currentLevel !== 'all') params.set('level', currentLevel); else params.delete('level');
+    var q = searchInput ? searchInput.value.trim() : '';
+    if (q) params.set('q', q); else params.delete('q');
+    var qs = params.toString();
+    var next = window.location.pathname + (qs ? '?' + qs : '') + window.location.hash;
+    try { window.history.replaceState(null, '', next); } catch (e) {}
+  }
 
   function filterLibrary() {
     var query = searchInput ? searchInput.value.trim().toLowerCase() : '';
@@ -100,6 +143,7 @@
     if (resultsCounter) {
       resultsCounter.textContent = visibleTotal;
     }
+    syncUrlState();
   }
 
   pillButtons.forEach(function (pill) {
@@ -124,6 +168,12 @@
     });
   });
 
+  if (sortSelect) {
+    sortSelect.addEventListener('change', function () {
+      sortClusterCards(sortSelect.value);
+    });
+  }
+
   if (searchInput) {
     searchInput.addEventListener('input', filterLibrary);
     window.addEventListener('keydown', function (e) {
@@ -133,6 +183,40 @@
         searchInput.blur();
       }
     });
+  }
+
+  // Hydrate initial filter state from URL query params
+  if (clusters.length && window.location.search) {
+    var initParams = new URLSearchParams(window.location.search);
+    var t = initParams.get('topic');
+    var lv = initParams.get('level');
+    var q = initParams.get('q');
+    var dirty = false;
+    if (t) {
+      var targetPill = pillButtons.find(function (b) { return b.getAttribute('data-filter') === t; });
+      if (targetPill) {
+        currentTopic = t;
+        pillButtons.forEach(function (b) {
+          var on = b === targetPill;
+          b.classList.toggle('on', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        dirty = true;
+      }
+    }
+    if (lv) {
+      var targetLv = levelButtons.find(function (b) { return b.getAttribute('data-level') === lv; });
+      if (targetLv) {
+        currentLevel = lv;
+        levelButtons.forEach(function (b) { b.classList.toggle('on', b === targetLv); });
+        dirty = true;
+      }
+    }
+    if (q && searchInput) {
+      searchInput.value = q;
+      dirty = true;
+    }
+    if (dirty) filterLibrary();
   }
 
   // 3. View Switcher (Grid vs Institutional Ledger View)

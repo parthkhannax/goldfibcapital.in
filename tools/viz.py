@@ -270,7 +270,7 @@ def tree(spec):
             place(c, d + 1, y)
             y += ch_
         fill = GOLD if d == 0 else ("#253c5b" if kids else "#1a2c45")
-        tc = "#0c1220" if d == 0 else TEXT
+        tc = "#0c1220" if d == 0 else "#f8fafc"
         box = (f'<rect x="{x}" y="{cy - bh / 2:.1f}" width="{nw}" height="{bh}" rx="7" fill="{fill}" '
                f'stroke="{GOLD if n.get("hl") else "rgba(255,255,255,.12)"}"/>'
                + mtext(x + 10, cy - bh / 2 + 6 + lh * .8, ls, size=12.5 if d else 13.5, lh=lh / 12.5, fill=tc, weight=700 if d < 2 else 400))

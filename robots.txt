@@ -3,4 +3,47 @@ Allow: /
 Disallow: /tools/
 Disallow: /content/
 
+# AI search and answer-engine crawlers explicitly permitted for citation visibility
+User-agent: GPTBot
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+
 Sitemap: https://goldfibcapital.in/sitemap.xml
+# LLMs context: https://goldfibcapital.in/llms.txt
+# LLMs full index: https://goldfibcapital.in/llms-full.txt
