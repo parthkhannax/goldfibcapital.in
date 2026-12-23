@@ -26,7 +26,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "content" / "blog"
 SITE = "https://goldfibcapital.in"
 EMAIL = "partners@goldfibcapital.in"
-AUTHOR = {"@type": "Organization", "name": "Goldfib Capital Research", "url": f"{SITE}/"}
+FOUNDER = {"@type": "Person", "name": "Parth Khanna", "jobTitle": "Founder", "url": f"{SITE}/about/",
+           "sameAs": ["https://www.linkedin.com/in/parthkhanna1/", "https://parthkhannax.github.io/"]}
+AUTHOR = {"@type": "Organization", "name": "Goldfib Capital Research", "url": f"{SITE}/about/", "founder": FOUNDER}
+CALL = "https://cal.com/parth-khanna-1/30min"
 
 CLUSTERS = {
     "ipo": ("IPO & Pre-IPO Intelligence",
@@ -46,7 +49,7 @@ CLUSTERS = {
 }
 
 LEVELS = {"beginner": "Beginner", "intermediate": "Intermediate", "advanced": "Advanced"}
-SCRIPTS = '<script src="/assets/site.js" defer></script>\n<script src="/assets/mail.js?v=hs2" defer></script>\n<script src="/assets/walkthrough.js?v=hs2" defer></script>\n'
+SCRIPTS = '<script src="/assets/cal.js?v=2" defer></script>\n<script src="/assets/site.js" defer></script>\n<script src="/assets/leads.js?v=1" defer></script>\n<script src="/assets/mail.js?v=hs3" defer></script>\n<script src="/assets/walkthrough.js?v=hs3" defer></script>\n'
 WT_URL = "/blog/walkthrough/"
 CTA_TEXT = "Get your personalised research report"
 HI_TEXT = "Say hi to Goldfib Capital"
@@ -104,17 +107,17 @@ def cta_box(a, end=False):
     cls = "cta cta-end" if end else "cta"
     return (f'<aside class="{cls}"><span class="eyebrow">{"Work with Goldfib" if end else "Talk to us"}</span>'
             f'<h3>{esc(head)}</h3><p>{esc(text)}</p>'
-            f'<div class="cta-row">{CTA_BTN}<a class="btn ghost" href="{esc(mailto(subj, body))}">{HI_TEXT} →</a>'
+            f'<div class="cta-row">{CTA_BTN}<a class="btn ghost" href="{CALL}" data-cal-open="article-{"end" if end else "mid"}">Book a 30-minute call →</a><a class="cta-mail" href="{esc(mailto(subj, body))}">or send an enquiry</a>'
             f'<span class="cta-note">A real person replies within one working day. No sales sequence.</span></div></aside>')
 
 
 NAV = ('<header class="nav"><div class="accent-bar"></div><div class="nav-inner"><a class="brand" href="/"><img src="/assets/logo-light.svg" alt="" width="30" height="30">Goldfib <span>Capital</span></a>'
-       '<ul class="nav-links"><li><a href="/#offering">Offering</a></li><li><a href="/#process">Process</a></li><li><a href="/blog/">Research</a></li></ul>'
+       '<ul class="nav-links"><li><a href="/#what">What we do</a></li><li><a href="/#process">Process</a></li><li><a href="/blog/">Research</a></li></ul>'
        f'<a class="btn nav-cta" href="{WT_URL}" data-walkthrough-open><span class="long">{CTA_TEXT}</span><span class="short">Get your free report</span> →</a>'
        '<button class="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button></div></header>')
 
 FOOT = ('<footer><div class="container"><div class="foot"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Goldfib <span>Capital</span></a>'
-        f'<nav><a href="/#offering">Offering</a><a href="/blog/">Research</a><a href="/feed.xml">RSS</a><a href="mailto:{EMAIL}">Contact</a></nav><span>© 2026 Goldfib Capital</span></div>'
+        f'<nav><a href="/#what">What we do</a><a href="/blog/">Research</a><a href="/feed.xml">RSS</a><a href="/contact/">Contact</a></nav><span>© 2026 Goldfib Capital</span></div>'
         '<p class="disclaimer"><b>Disclaimer:</b> Goldfib Capital provides information and insights for educational purposes only. We are not registered with SEBI as an investment advisor, research analyst, portfolio manager, or any other regulated entity. Nothing here is investment advice or a recommendation to buy, sell or hold any financial instrument. Figures marked illustrative are worked examples, not forecasts. Regulations and tax rules change; verify current rules with the regulator or a qualified professional before acting.</p>'
         '</div></footer>')
 
@@ -135,8 +138,10 @@ def head(title, desc, url, extra="", og_type="article"):
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Goldfib Capital">
 <meta property="og:locale" content="en_IN">
-<meta property="og:image" content="{SITE}/assets/logo.svg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{SITE}/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Goldfib Capital Research" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -178,6 +183,7 @@ def build_article(a, all_articles):
     toc = "".join(f'<li><a href="#{i}"><span>{n:02d}</span>{re.sub("<[^>]+>", "", t)}</a></li>' for n, (i, t) in enumerate(h2s, 1))
     faq_html = "".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in a.get("faq", []))
     takeaways = "".join(f"<li>{esc(t)}</li>" for t in a.get("takeaways", []))
+    sources = "".join(f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["title"])}</a></li>' for x in a.get("sources", []))
     cname = CLUSTERS[a["cluster"]][0]
 
     same = [x for x in all_articles if x["cluster"] == a["cluster"] and x["slug"] != a["slug"]]
@@ -191,7 +197,7 @@ def build_article(a, all_articles):
         {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["description"],
          "datePublished": a["date"], "dateModified": a.get("updated", a["date"]), "author": AUTHOR,
          "publisher": {"@type": "Organization", "name": "Goldfib Capital", "url": f"{SITE}/", "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/logo.svg"}},
-         "mainEntityOfPage": url, "keywords": ", ".join(a.get("keywords", [])), "articleSection": cname,
+         "mainEntityOfPage": url, "image": f"{SITE}/assets/img/og.png", **({"citation": [x["url"] for x in a["sources"]]} if a.get("sources") else {}), "keywords": ", ".join(a.get("keywords", [])), "articleSection": cname,
          "about": a.get("keywords", [])[:3], "inLanguage": "en-IN", "wordCount": words,
          "isPartOf": {"@type": "Blog", "name": "Goldfib Capital Research", "url": f"{SITE}/blog/"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -213,7 +219,7 @@ def build_article(a, all_articles):
 <main>
 <header class="art-head"><div class="container narrow">
   <nav class="crumbs" aria-label="breadcrumb"><a href="/">Goldfib</a><span>/</span><a href="/blog/">Research</a><span>/</span><a href="/blog/#{a['cluster']}">{esc(cname)}</a></nav>
-  <div class="meta-row">{level(a)}<span class="tag">{esc(cname)}</span>{'<span class="tag ghost">Pillar guide</span>' if a.get('pillar') else ''}<span>{a['minutes']} min read</span><span>{human_date(a['date'])}</span></div>
+  <div class="meta-row">{level(a)}<span class="tag">{esc(cname)}</span>{'<span class="tag ghost">Pillar guide</span>' if a.get('pillar') else ''}<span>{a['minutes']} min read</span><span>{'Updated ' + human_date(a['updated']) if a.get('updated') else human_date(a['date'])}</span></div>
   <h1>{esc(a['title'])}</h1>
   <p class="dek">{esc(a.get('dek', a['description']))}</p>
   <div class="answer"><span class="eyebrow">Short answer</span><p>{esc(a['answer'])}</p></div>
@@ -226,6 +232,7 @@ def build_article(a, all_articles):
     {f'<div class="takeaways"><p class="eyebrow">Key takeaways</p><ul>{takeaways}</ul></div>' if takeaways else ''}
     {body}
     {f'<section class="faq" id="faq"><h2>Frequently asked questions</h2>{faq_html}</section>' if faq_html else ''}
+    {f'<section class="sources" id="sources"><h2>Sources</h2><ul>{sources}</ul></section>' if sources else ''}
     {cta_box(a, end=True)}
     <section class="related"><h2>Keep reading</h2><div class="rel-grid">{rel_html}</div></section>
   </article>
@@ -377,9 +384,45 @@ def build_walkthrough():
     out.write_text(page)
 
 
+def build_contact():
+    url = f"{SITE}/contact/"
+    title = "Contact Goldfib Capital"
+    desc = "Book a 30-minute call with Goldfib Capital or email the desk about research, deal diligence or automation for your family office. We reply in one working day."
+    page = head(title, desc, url, extra=ld({"@context": "https://schema.org", "@type": "ContactPage", "name": title, "url": url,
+                "mainEntity": {"@type": "Organization", "name": "Goldfib Capital", "email": EMAIL, "url": f"{SITE}/", "founder": FOUNDER}})
+                + SCRIPTS, og_type="website")
+    page += f"""
+<body>
+{NAV}
+<main>
+<header class="art-head"><div class="container narrow">
+  <h1>Talk to Goldfib Capital</h1>
+  <p class="dek">Bring one live deal, one messy spreadsheet or one company you need researched. On the call we will tell you whether we can help and what the first piece of work would be.</p>
+  <div class="cta-row"><a class="btn" href="{CALL}" data-cal-open="contact">Book a 30-minute call →</a><a class="btn ghost" href="{esc(mailto('Enquiry for Goldfib Capital'))}">Send an enquiry →</a></div>
+</div></header>
+<div class="container narrow"><article class="prose">
+  <h2 id="useful">What helps us give a useful answer</h2>
+  <ul><li><b>For a deal:</b> the deck or a two-line description, the size of the cheque and your decision date.</li>
+  <li><b>For research:</b> the companies you follow and what you use today.</li>
+  <li><b>For automation:</b> the report or reconciliation that takes the most time, and which systems the data sits in.</li></ul>
+  <p>Please leave confidential documents out of the first message. We can agree on how to share them after we speak.</p>
+  <h2 id="limits">What we do not do</h2>
+  <p>We are not registered with SEBI and we do not give investment advice, stock tips or portfolio management. We do research, diligence support and software for people who make their own decisions.</p>
+  <p>You can also write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+</article></div>
+</main>
+{FOOT}
+</body>
+</html>
+"""
+    out = ROOT / "contact" / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page)
+
+
 def build_feeds(arts):
     today = dt.date.today().isoformat()
-    static = [("/", today), ("/about/", None), ("/blog/", today), (WT_URL, today)]
+    static = [("/", today), ("/about/", None), ("/contact/", None), ("/blog/", today), (WT_URL, today)]
     urls = "".join(f"<url><loc>{SITE}{p}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for p, d in static)
     urls += "".join(f"<url><loc>{SITE}/blog/{a['slug']}/</loc><lastmod>{a.get('updated', a['date'])}</lastmod></url>\n" for a in arts)
     (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
@@ -413,11 +456,14 @@ def build_home(arts):
     home = ROOT / "index.html"
     html_ = re.sub(r"<!-- research:start -->.*?<!-- research:end -->",
                    lambda m: f'<!-- research:start --><div class="rgrid">{cards}</div><!-- research:end -->', home.read_text(), flags=re.S)
+    html_ = re.sub(r"Research Library \(\d+ Guides\)", f"Research Library ({len(arts)} Guides)", html_)
     home.write_text(html_)
 
 
 def main():
     arts = [load(p) for p in sorted(SRC.glob("*.md"))]
+    if "--all" not in sys.argv:  # future-dated articles stay unpublished until a build on or after their date
+        arts = [a for a in arts if a["date"] <= dt.date.today().isoformat()]
     slugs = [a["slug"] for a in arts]
     assert len(slugs) == len(set(slugs)), "duplicate slug"
     arts.sort(key=lambda a: (a["date"], a.get("order", 99)), reverse=True)
@@ -431,6 +477,7 @@ def main():
         print(f"  {a['slug']:<48} {w:>5} words {a['minutes']:>2} min  {' '.join(warn)}")
     build_index(arts)
     build_walkthrough()
+    build_contact()
     build_feeds(arts)
     build_home(arts)
     print(f"built {len(arts)} articles")

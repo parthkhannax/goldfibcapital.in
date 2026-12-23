@@ -1878,3 +1878,8 @@ footer {
   margin-bottom: 22px;
 }
 
+
+/* Sources list and text-link enquiry */
+.sources ul { padding-left: 1.1rem; }
+.sources li { margin: 6px 0; font-size: .92rem; }
+.cta-mail { font-size: .88rem; text-decoration: underline; align-self: center; color: inherit; }

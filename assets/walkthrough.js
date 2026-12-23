@@ -302,34 +302,10 @@
       var email = (e.target.email && e.target.email.value.trim()) || '';
       var name = (e.target.firstname && e.target.firstname.value.trim()) || '';
 
-      try {
-        var leads = JSON.parse(localStorage.getItem('goldfib_leads') || '[]');
-        leads.push({
-          source: 'walkthrough_step5',
-          email: email,
-          name: name,
-          company: d.org,
-          coverage: d.N,
-          desk_cost: d.desk,
-          cost_per_report: d.cprM,
-          url: location.href,
-          timestamp: new Date().toISOString()
-        });
-        localStorage.setItem('goldfib_leads', JSON.stringify(leads));
-
-        if (window._hsq && email) {
-          window._hsq.push(['identify', {
-            email: email,
-            firstname: name,
-            company: d.org
-          }]);
-          window._hsq.push(['trackEvent', {
-            id: 'Goldfib Walkthrough Plan Generated',
-            value: d.N + ' companies'
-          }]);
-        }
-      } catch (err) {}
-
+      window.gfSendLead({
+        email: email, firstname: name, company: d.org,
+        message: '[Research walkthrough] ' + d.N + ' companies, in-house desk ' + inr(d.desk) + ' a year, ' + inr(d.cprM) + ' per report'
+      });
       report();
       $('.wt-done', card).classList.add('on');
     });
