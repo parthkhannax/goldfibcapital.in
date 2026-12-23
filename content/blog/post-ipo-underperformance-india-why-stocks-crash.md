@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 20
 date: 2026-10-07
+updated: '2026-12-23'
 keywords: [post-IPO performance India, why IPOs crash, IPO long term returns Nifty, IPO underperformance study, IPO listing day trap, Indian primary market research]
 answer: "Empirical studies of Indian primary markets reveal a stark institutional reality: over 60% of newly listed companies fail to beat the Nifty 50 over a three-year holding period. High listing pops give way to multi-year underperformance driven by aggressive pre-IPO earnings management, inflated issue valuations, and anchor lock-in supply cliffs."
 takeaways:
@@ -32,7 +33,7 @@ Every bull market in Indian equities manufactures the same seductively simple my
 
 The financial press feeds this narrative relentlessly. On listing mornings, business channels celebrate opening-day fireworks: *'Stock debuts at 80% premium!'*, *'Investors make ₹15,000 per lot in 5 minutes!'*.
 
-Yet if you step away from listing-day television studios and examine the empirical data over 1-year, 3-year, and 5-year investment horizons, a profoundly different mathematical reality emerges.
+Returns over one, three and five years look very different from listing-day returns.
 
 Initial public offerings, as a collective asset class, systematically underperform the broader market. Over 60% of companies that go public on the NSE and BSE fail to generate alpha over the Nifty 50 over a three-year holding period, leaving late-arriving public investors with underwater portfolios and years of dead money.
 
@@ -103,7 +104,7 @@ In the four quarters following an IPO, the company's financial results almost un
 - **Corporate Distraction**: Management teams spend months dealing with post-listing investor relations roadshows and board governance compliance rather than operational execution.
 
 ### Stage 4: The Lock-In Supply Avalanche
-At Month 1 (50% anchor unlock), Month 3 (100% anchor unlock), and Month 6 (pre-IPO non-promoter unlock), eligible market supply explodes. As early venture capital funds and hedge funds harvest gains, the stock experiences persistent, relentless downward drift.
+At Month 1 (50% anchor unlock), Month 3 (100% anchor unlock), and Month 6 (pre-IPO non-promoter unlock), more shares can be sold. As early venture capital funds and hedge funds harvest gains, the stock drifts down.
 
 ::: note The Quality Decile Rule
 Out of every 100 IPOs, roughly 10 become extraordinary compounders (e.g., Titan, TCS, Astral, Bajaj Finance). The failure of IPO investing is not that great companies don't go public; it is that retail investors pay bubble valuations on Day 1 for the 90 mediocre businesses that accompany them.
@@ -151,6 +152,6 @@ Institutional research desks avoid relying on syndicate research, building indep
 
 Initial public offerings are designed to sell stock at the highest possible price the market will bear. 
 
-True institutional investing is the exact opposite: buying exceptional businesses at the lowest possible price when market sentiment is temporarily distracted.
+Patient investors do the opposite and wait for a good business at a lower price.
 
-By recognizing that 60%+ of Indian IPOs decay over multi-year horizons, family offices and long-term allocators can ignore the promotional roar of morning television, wait out the post-listing liquidity hangover, and deploy capital with profound asymmetrical advantage.
+By recognizing that 60%+ of Indian IPOs decay over multi-year horizons, long-term investors can afford to wait for lock-ins to expire and a few quarters of reported results before buying.

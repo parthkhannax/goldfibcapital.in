@@ -9,6 +9,7 @@ cluster: family-office
 level: advanced
 order: 7
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - family office asset allocation india
 - indian family office portfolio strategy
@@ -55,7 +56,7 @@ cta:
   subject: Asset allocation modeling enquiry
 ---
 
-The conventional 60/40 balanced portfolio—allocating 60% to listed equities and 40% to government bonds or debt mutual funds—is structurally obsolete for Indian family offices managing ₹100 crore to ₹1,000 crore.
+The conventional 60/40 balanced portfolio—allocating 60% to listed equities and 40% to government bonds or debt mutual funds—does not suit many Indian family offices managing ₹100 crore to ₹1,000 crore.
 
 In the Indian macro environment, domestic retail inflation averages 5% to 6%, while real wealth erosion is compounded by a secular 3% to 4% annual depreciation of the Indian Rupee against the US Dollar. Following the removal of long-term debt mutual fund indexation in 2023, traditional debt instruments yield less than 5% net of top-bracket taxes. For an ultra-high-net-worth family, a 60/40 allocation results in negative real post-tax compounding.
 

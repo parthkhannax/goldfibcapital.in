@@ -8,6 +8,7 @@ cluster: automation
 level: advanced
 order: 22
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - nlp sentiment analysis earnings calls india
 - analyzing earnings call transcripts python
@@ -56,7 +57,7 @@ cta:
 
 During Indian corporate earnings season, over 800 listed companies host quarterly investor conference calls within a four-week window. A dedicated research team of three analysts covering 60 stocks is physically incapable of listening to 60 hours of audio recordings and manually parsing hundreds of pages of PDF transcripts.
 
-Consequently, sell-side and buy-side analysts rely on skimmed summaries, missing critical qualitative inflection points: subtle shifts in management confidence, non-answers regarding margin pressures, and quiet retreats from multi-year capex guidance.
+Consequently, sell-side and buy-side analysts rely on skimmed summaries, and miss subtle shifts in management confidence, non-answers regarding margin pressures, and quiet retreats from multi-year capex guidance.
 
 Institutional quantitative desks have solved this information bottleneck by deploying **Automated NLP and Sentiment Extraction Pipelines**. By processing transcripts through specialized language models, desks score management evasiveness, track guidance delivery, and isolate qualitative alpha in seconds.
 

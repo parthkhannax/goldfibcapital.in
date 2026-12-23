@@ -9,6 +9,7 @@ cluster: markets
 level: intermediate
 order: 49
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - current account deficit cad usd inr depreciation
 - crude oil import bill trade deficit india
@@ -99,7 +100,7 @@ data:
 caption: "External balance dynamics: A $245 billion goods trade deficit is largely offset by $280 billion in combined net services and diaspora remittances."
 ```
 
-If crude oil spikes to $120 per barrel while global IT spending slows down, the services surplus fails to cover the goods deficit, pushing the CAD beyond the critical 3.0% danger threshold.
+If crude oil spikes to $120 per barrel while global IT spending slows down, the services surplus fails to cover the goods deficit, pushing the CAD beyond 3.0% of GDP.
 
 ## The CAD Stress Thresholds and Rupee Depreciation Velocity
 
@@ -145,7 +146,7 @@ By maintaining an FX reserve war chest exceeding $650 billion, the central bank 
 
 ## Portfolio Implications for Institutional Investors
 
-Understanding USD/INR dynamics drives three critical portfolio decisions:
+Understanding USD/INR dynamics matters for three portfolio decisions:
 
 1. **The Exporter Natural Hedge**: During periods of expanding CAD and rupee weakness, software exporters (TCS, Infosys) and pharmaceutical manufacturers (Sun Pharma, Cipla) experience margin expansion because their revenues are billed in USD while operating expenses (employee salaries) are denominated in depreciating INR.
 2. **The Importer Margin Squeeze**: Capital goods and electronics assemblers that import raw materials and components from China face severe gross margin compression unless they possess absolute pricing power to pass price increases to domestic consumers.

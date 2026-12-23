@@ -8,6 +8,7 @@ cluster: family-office
 level: advanced
 order: 2
 date: 2026-11-02
+updated: '2026-12-23'
 keywords:
   - "indian family trust vs uae foundation"
   - "difc foundation succession planning"
@@ -78,7 +79,7 @@ The single biggest operational difference between an Indian trust and a UAE foun
 Under the **Indian Trusts Act, 1882**, a trust is not a separate legal entity. It is an obligation annexed to the ownership of property. When an Indian trust acquires listed shares or opens a bank account, the asset is held in the name of the trustee (e.g., *"ABC Trustee Services Ltd as Trustee of the Sharma Family Trust"*). 
 
 This creates continuous friction:
-1. **Demat and Bank Account Red Tape**: If an individual trustee passes away or is replaced, every demat account, bank signatory card, and property deed must be re-registered, triggering administrative gridlock.
+1. **Demat and Bank Account Red Tape**: If an individual trustee passes away or is replaced, every demat account, bank signatory card, and property deed must be re-registered, which takes time.
 2. **Foreign Custodian Incomprehension**: Tier-one international banks in Switzerland, London, or Singapore frequently refuse to open custody accounts directly for Indian un-codified trusts, citing unclear regulatory registries and anti-money laundering (AML) liability.
 
 In contrast, **DIFC Foundations** (governed by DIFC Law No. 3 of 2018) and **ADGM Foundations** (governed by ADGM Foundations Regulations 2017) are fully incorporated legal bodies.
@@ -190,7 +191,7 @@ caption: "Indian discretionary trusts face a punitive 42.74% Maximum Marginal Ra
 
 ### 1. Taxation of Indian Private Trusts
 - **Determinate Trust**: If the beneficiaries are specifically named and their exact shares are fixed in the deed, tax is assessed in the hands of the trustee as a representative assessee at the individual tax rates of each beneficiary.
-- **Discretionary Trust**: If the trustee has discretion over who receives income and in what proportions, the entire income is taxed at the **Maximum Marginal Rate (MMR)** of **42.74%** (30% slab + 37% surcharge + 4% cess). This creates a massive compounding drag on reinvested capital.
+- **Discretionary Trust**: If the trustee has discretion over who receives income and in what proportions, the entire income is taxed at the **Maximum Marginal Rate (MMR)** of **42.74%** (30% slab + 37% surcharge + 4% cess). This reduces reinvested capital.
 
 ### 2. Taxation of DIFC / ADGM Foundations
 - **UAE Corporate Tax**: Foundations established purely for passive investment holding, wealth preservation, and family succession qualify for a 0% effective rate under the UAE Corporate Tax Law (Cabinet Decision No. 55 of 2023). They do not conduct commercial business and are treated as tax-transparent family vehicles.
@@ -203,6 +204,6 @@ caption: "Indian discretionary trusts face a punitive 42.74% Maximum Marginal Ra
 Promoters must not view Indian trusts and UAE foundations as mutually exclusive. In institutional family offices, they operate in tandem:
 
 1. **Keep Indian Real Estate and Operating Companies Domestic**: Immovable properties in India and controlling equity in Indian unlisted operating companies should remain within an **Indian Private Family Trust**. Attempting to transfer Indian land or controlling promoter shares directly into an offshore foundation triggers immediate capital gains tax, stamp duty, and complex FDI approvals under RBI regulations.
-2. **Move Global Assets, Foreign Equity, and Multi-Currency Liquidity to the UAE**: All liquid wealth remitted via LRS, proceeds from international acquisitions, and global real estate (Dubai, London, US) should be consolidated under a **DIFC or ADGM Foundation**. This insulates foreign capital from Indian probate, provides common-law succession, and allows heirs living overseas to access capital seamlessly.
+2. **Move Global Assets, Foreign Equity, and Multi-Currency Liquidity to the UAE**: All liquid wealth remitted via LRS, proceeds from international acquisitions, and global real estate (Dubai, London, US) should be consolidated under a **DIFC or ADGM Foundation**. This insulates foreign capital from Indian probate, provides common-law succession, and allows heirs living overseas to access capital directly.
 
 For a deeper dive into cross-border structuring, review our analysis on [Dubai vs GIFT City Family Office Structuring](/blog/dubai-vs-gift-city-family-office-structuring/) and our guide to setting up an [Institutional Family Office Research Function](/blog/family-office-research-function-india/).

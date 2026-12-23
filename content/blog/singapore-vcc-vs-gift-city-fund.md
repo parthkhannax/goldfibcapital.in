@@ -9,6 +9,7 @@ cluster: family-office
 level: advanced
 order: 12
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - singapore vcc vs gift city
 - variable capital company singapore indian lp
@@ -169,7 +170,7 @@ caption: "Capital origin dictates fund domicile: international institutions requ
 ```
 
 1. **If Raising Primarily from Western Institutional LPs (US Endowments, European Pension Funds)**: Choose **Singapore**. International institutional allocators have strict investment mandates that require proven regulatory regimes like MAS. GIFT City, while growing rapidly, still encounters operational friction during institutional LP diligence committees.
-2. **If Deploying Domestic Indian Promoter Wealth via ODI/OPI**: Choose **GIFT City**. Funding an offshore Singapore entity from India requires navigating stringent RBI ODI restrictions and complex round-tripping rules. GIFT City is treated as an offshore zone on Indian soil, allowing domestic corporates to invest up to 400% of net worth under the automatic route with zero foreign exchange delays.
+2. **If Deploying Domestic Indian Promoter Wealth via ODI/OPI**: Choose **GIFT City**. Funding an offshore Singapore entity from India means complying with RBI ODI limits and round-tripping rules. GIFT City is treated as an offshore zone on Indian soil, allowing domestic corporates to invest up to 400% of net worth under the automatic route with zero foreign exchange delays.
 3. **The Master-Feeder Consensus**: High-scaling fund managers establish a **Singapore Master Fund** (to pool US and European capital) and a **GIFT City Feeder Fund** (to pool domestic Indian family offices), co-investing into the master strategy without tax leakage.
 
 For an in-depth look at Gulf holding structures, read our comparison of [Dubai vs GIFT City Family Office Structuring](/blog/dubai-vs-gift-city-family-office-structuring/) and our guide on [PMS vs AIF vs Direct Equity](/blog/pms-vs-aif-vs-direct-equity-india/).

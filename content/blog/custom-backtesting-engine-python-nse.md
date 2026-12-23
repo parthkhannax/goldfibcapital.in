@@ -9,6 +9,7 @@ cluster: automation
 level: advanced
 order: 25
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - python backtesting engine nse equities
 - backtesting quantitative strategies india
@@ -56,11 +57,11 @@ cta:
   subject: Quantitative backtesting engine enquiry
 ---
 
-Building a backtest that shows attractive historical returns is remarkably easy. Generating live, real-world alpha in Indian capital markets using that backtest is exceptionally difficult.
+Building a backtest that shows attractive historical returns is remarkably easy. Making money with that backtest in live Indian markets is much harder.
 
 Most quantitative models developed by retail traders and inexperienced funds suffer from fatal architectural flaws: **survivorship bias**, **lookahead bias**, and **unrealistic transaction cost modeling**. When deployed in live trading on the National Stock Exchange (NSE), strategies that demonstrated a 25% CAGR and 2.2 Sharpe ratio in simulation quickly collapse into negative returns.
 
-To develop institutional-grade systematic strategies, quantitative desks build **Event-Driven Backtesting Engines in Python** designed to replicate the friction and informational realities of Indian trading.
+Quantitative desks use **Event-Driven Backtesting Engines in Python** designed to replicate the friction and informational realities of Indian trading.
 
 ```viz
 type: columns
@@ -142,7 +143,8 @@ The execution model must programmatically deduct:
 2. **Stamp Duty**: 0.015% on buyer value.
 3. **GST**: 18% levied on brokerage and exchange charges.
 4. **Market Impact Slippage Model**: Slippage is not a fixed percentage; it scales with order size relative to Average Daily Traded Volume (ADTV):
-$$	ext{Slippage (bps)} = \gamma 	imes \left( rac{	ext{Order Size}}{	ext{ADTV}_{30}} ight)^{lpha}$$
+$$	ext{Slippage (bps)} = \gamma 	imes \left( rac{	ext{Order Size}}{	ext{ADTV}_{30}} 
+ight)^{lpha}$$
 
 <p>CTA</p>
 

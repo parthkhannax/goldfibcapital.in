@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 18
 date: 2026-10-09
+updated: '2026-12-23'
 keywords: [OFS vs Fresh Issue, Offer for Sale meaning, Indian IPO capital allocation, promoter exit signals, PE exit IPO, primary vs secondary shares]
 answer: "An IPO's split between Fresh Issue and Offer for Sale (OFS) reveals management's true intent. While Fresh Issue capital strengthens the corporate balance sheet by retiring debt or funding productive capex, an OFS provides personal liquidity to promoters and private equity funds with zero capital entering the operating business."
 takeaways:
@@ -123,12 +124,12 @@ caption: "Source: Historical analysis across 120 NSE main-board IPOs over 5 year
 Statistical data across five years of Indian public listings reveals that IPOs with high Fresh Issue proportions systematically outperform heavy OFS listings over a 3-year holding period.
 
 The reasons are operational:
-- **Balance Sheet Strength**: Fresh capital pays down expensive working capital debt, unlocking an immediate boost to Profit Before Tax (PBT) through lower finance costs.
+- **Balance Sheet Strength**: Fresh capital pays down expensive working capital debt, which raises Profit Before Tax (PBT) through lower finance costs.
 - **Capacity Creation**: Fresh capital builds plants, acquires automated machinery, and funds technology R&D, generating incremental revenue 24 months post-listing.
 - **Incentive Alignment**: In a heavy OFS, promoters and early venture investors have already locked in generational wealth. Their hunger to aggressively defend market share against younger competitors frequently diminishes.
 
 ::: warn The '100% Private Equity Exit' Red Flag
-Be exceptionally cautious when a private equity fund sells 100% of its holding in an IPO, leaving zero residual skin in the game. Private equity firms possess insider information, board seats, and detailed monthly MIS reports. When they choose complete liquidation over partial de-risking, it strongly implies they believe the company's compounding rate has peaked.
+Be careful when a private equity fund sells 100% of its holding in an IPO, leaving zero residual skin in the game. Private equity firms possess insider information, board seats, and detailed monthly MIS reports. When they choose complete liquidation over partial de-risking, it strongly implies they believe the company's compounding rate has peaked.
 :::
 
 ## The Dilution Math: Why Fresh Issues Require Scrutiny

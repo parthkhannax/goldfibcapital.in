@@ -10,6 +10,7 @@ cluster: research
 level: intermediate
 order: 33
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - analyzing contingent liabilities annual reports india
 - notes to accounts off balance sheet risk
@@ -60,13 +61,16 @@ cta:
     that extract contingent liabilities directly from Indian corporate PDF annual
     reports.
   subject: Contingent liabilities scraper enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 In equity analysis, what appears on the balance sheet is only half the story. The most devastating solvency shocks in Indian corporate history originated not from reported bank borrowings, but from **off-balance-sheet contingent liabilities** buried deep in the Notes to Accounts.
 
 Under Indian Accounting Standards (Ind AS 37), companies are not required to recognize contingent liabilities on the face of the balance sheet if management assesses the likelihood of cash outflow as 'possible' rather than 'probable'.
 
-This discretion gives aggressive managements leeway to keep massive tax disputes, customs penalties, and subsidiary debt guarantees off their debt ratios.
+This discretion lets aggressive managements keep large tax disputes, customs penalties, and subsidiary debt guarantees off their debt ratios.
 
 ```viz
 type: columns
@@ -79,6 +83,10 @@ data:
   - ["Pending EPC Liquidated Damages", 115.0]
 caption: "Off-balance-sheet reality: Disclosed contingent liabilities can easily exceed reported long-term borrowings."
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 148 → 280. Check the current text before you file.
+:::
 
 ## The Three High-Risk Categories of Contingent Liabilities
 

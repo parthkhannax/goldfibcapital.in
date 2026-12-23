@@ -10,6 +10,7 @@ cluster: investor-tax
 level: intermediate
 order: 46
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - gift taxation section 56 2 x income tax india
 - definition of relative gift tax exemption
@@ -55,13 +56,16 @@ cta:
   body: Goldfib Capital designs gift deed structures, private trust indentures, and
     clubbing tax models for Indian family offices and business patriarchs.
   subject: Family gift structuring enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 In Indian family businesses and high-net-worth households, intergenerational wealth transfer often begins with gifts: a patriarch gifting equity shares in the flagship company to children, transferring commercial property to a daughter-in-law, or seeding an investment corpus for grandchildren.
 
 However, since the abolition of the Gift Tax Act in 1998, gift taxation has been re-introduced into the **Income-tax Act under Section 56(2)(x)** as 'Income from Other Sources'.
 
-Without precise structural planning, an innocent family transfer can trigger massive income tax liabilities at peak 39% slab rates for the recipient or activate statutory **clubbing provisions under Section 64**.
+Without planning, an ordinary family transfer can be taxed at the highest slab rate for the recipient or activate statutory **clubbing provisions under Section 64**.
 
 ```viz
 type: flow
@@ -80,6 +84,10 @@ steps:
     sub: "If gift is to spouse or minor child, subsequent income generated is clubbed back with donor's taxable income."
     tag: "Clubbing Risk"
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 56 → 92, 64 → 99. Check the current text before you file.
+:::
 
 ## The Scope of Section 56(2)(x)
 
@@ -125,7 +133,7 @@ steps:
     tag: "Collateral Line"
 ```
 
-### Critical Exclusions (Not Relatives):
+### Exclusions (Not Relatives):
 - **Cousins**: Gifts between first cousins are **fully taxable**. A gift of ₹25 lakh from a first cousin triggers full income tax.
 - **Nephews and Nieces**: While an uncle can gift tax-free to a nephew (lineal descendant connection), gifts from a nephew to an uncle are frequently litigated.
 - **Friends and Business Associates**: Completely taxable above ₹50,000.
@@ -159,6 +167,6 @@ To transfer wealth intergenerationally while retaining governance control and av
 
 <p>Structuring family gifts or private family trusts? <strong><a href="/contact/">Reach out to Goldfib Capital</a></strong> to design legally fortified gift deeds, trust indentures, and intergenerational succession frameworks.</p>
 
-By adhering strictly to the statutory definition of relatives, navigating Section 64 clubbing rules, and leveraging private trusts, family offices execute multi-generational wealth transfers with zero tax friction.
+Check three things before any transfer: whether the recipient is a relative under the Act, whether clubbing applies to the income, and whether a trust suits the family better than an outright gift.
 
 For related frameworks, read our guide on [Indian Family Trust vs UAE Foundation](/blog/indian-family-trust-vs-uae-foundation-difc/) and [Next-Gen Wealth Transfer for Family Offices](/blog/next-gen-wealth-transfer-family-office/).

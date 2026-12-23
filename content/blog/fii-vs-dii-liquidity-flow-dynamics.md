@@ -10,6 +10,7 @@ cluster: markets
 level: intermediate
 order: 50
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - fii vs dii liquidity dynamics indian equities
 - systematic investment plan sip monthly inflows amfi
@@ -68,7 +69,7 @@ During the 2013 Taper Tantrum, minor foreign capital outflows caused the Rupee t
 
 Today, Indian capital market microstructure has undergone a **structural transformation**.
 
-The rapid financialization of Indian household savings—manifested in over **₹23,000 crore ($2.8 billion) of monthly programmatic mutual fund Systematic Investment Plan (SIP) inflows**—has installed a domestic institutional liquidity floor that successfully neutralizes massive foreign selling waves.
+The rapid financialization of Indian household savings—manifested in over **₹23,000 crore ($2.8 billion) of monthly programmatic mutual fund Systematic Investment Plan (SIP) inflows**—gives domestic institutions steady money to buy with when foreign investors sell.
 
 ```viz
 type: flow
@@ -106,7 +107,7 @@ caption: "The retail compounding wave: Monthly SIP inflows have expanded by over
 ```
 
 In addition to retail SIPs, long-term contractual domestic capital has surged:
-- **EPFO (Employees' Provident Fund Organisation)**: Mandatorily allocates 15% of its massive monthly provident fund collections into equity exchange-traded funds (ETFs).
+- **EPFO (Employees' Provident Fund Organisation)**: Mandatorily allocates 15% of its monthly provident fund collections into equity exchange-traded funds (ETFs).
 - **NPS (National Pension System)**: Captures continuous monthly equity allocations from government and corporate employees.
 - **Life Insurance Corporation (LIC) & Private Insurers**: Deploy steady premium cash flows into blue-chip equity compounders.
 
@@ -131,7 +132,7 @@ Yet during this historic exit wave, the benchmark Nifty 50 corrected by a modest
 
 ## FII vs DII: Contrasting Institutional Behaviors
 
-To navigate market cycles, institutional traders analyze the differing operational mandates of foreign versus domestic capital:
+Foreign and domestic institutions buy and sell for different reasons:
 
 ```viz
 type: quadrant

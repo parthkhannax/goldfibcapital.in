@@ -10,6 +10,7 @@ cluster: research
 level: intermediate
 order: 40
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - evaluating promoter capital allocation india
 - return on capital employed roce vs cost of capital
@@ -134,11 +135,11 @@ Management is pouring good money after bad, and a valuation multiple de-rating i
 
 When screening Indian management teams, institutional research desks look for five classic capital allocation red flags:
 
-1. **Empire-Building Overseas M&A**: Acquiring a struggling European or North American business to gain 'global scale'. Between 2005 and 2012, dozens of Indian corporates took on massive foreign currency debt to buy overseas assets, leading to catastrophic corporate debt restructurings (CDR).
+1. **Empire-Building Overseas M&A**: Acquiring a struggling European or North American business to gain 'global scale'. Between 2005 and 2012, dozens of Indian corporates borrowed heavily in foreign currency to buy overseas assets, and many ended in corporate debt restructuring (CDR).
 2. **Unrelated Diversifications**: A successful IT software firm using cash reserves to buy hotel properties or real estate land banks, or a textile manufacturer diversifying into solar power parks.
 3. **Continuous Equity Dilution**: Issuing Qualified Institutional Placements (QIPs) or warrants year after year to fund operating losses rather than financing growth through internal cash generation.
 4. **Hoarding Low-Yield Cash on Balance Sheet**: Retaining hundreds of crores in 6% fixed deposits while paying 10% interest on outstanding debt, or refusing to return surplus cash to shareholders.
-5. **Surprise Capex Announcements at the Top of the Cycle**: Announcing massive greenfield plant expansions precisely when product commodity prices are at all-time highs, ensuring that new capacity goes live just as the cycle turns down.
+5. **Surprise Capex Announcements at the Top of the Cycle**: Announcing large new plants when product commodity prices are at all-time highs, ensuring that new capacity goes live just as the cycle turns down.
 
 ```viz
 type: quadrant

@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 7
 date: 2026-10-19
+updated: '2026-12-23'
 keywords: [Tata Technologies IPO, Tata Tech valuation, ER&D companies India, Tata Elxsi vs Tata Tech, VinFast client risk, anchor lock in expiry]
 answer: "Tata Technologies surged 160% on its November 2023 debut, reaching ₹1,300 per share before entering a prolonged multi-quarter drift below ₹1,000. While a leader in automotive engineering research and development (ER&D), extreme revenue concentration in JLR and VinFast, paired with a global slowdown in EV spending, compressed revenue growth."
 takeaways:
@@ -152,7 +153,7 @@ Institutional equity research teams monitor these operational KPIs through [quar
 
 ## Institutional Takeaway: Sizing Quality on Multiple Compression
 
-Tata Technologies remains an engineering powerhouse with a blue-chip parent, zero net debt, and exceptional engineering talent. 
+Tata Technologies has a strong parent, no net debt and a skilled engineering base. 
 
 Its efforts to diversify into commercial aerospace contracts (partnering with Airbus) and state government industrial skilling centers are expanding its non-auto revenue base.
 

@@ -10,6 +10,7 @@ cluster: family-office
 level: intermediate
 order: 13
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - lp due diligence venture capital india
 - private equity fund due diligence family office
@@ -147,7 +148,7 @@ LPs must perform **Granular Deal Attribution**:
 - Identify specifically who sourced, negotiated, monitored, and exited each successful portfolio company.
 - If the two founding partners who generated 80% of Fund I's returns left to launch their own fund, Fund II and Fund III are essentially first-time funds trading on legacy reputation.
 
-Furthermore, conduct independent, off-the-record reference calls with founders who were backed by the GP. Ask the critical question: *"When your company faced an existential operational crisis, was this GP supportive and constructive, or did they become litigious and destructive?"*
+Furthermore, conduct independent, off-the-record reference calls with founders who were backed by the GP. Ask: *"When your company was in trouble, what did this GP do?"*
 
 <p>CTA</p>
 

@@ -10,6 +10,7 @@ cluster: markets
 level: intermediate
 order: 48
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - indian sovereign yield curve inversion signals
 - g sec 10 year vs 1 year spread rbi
@@ -110,7 +111,7 @@ caption: "Cycle shifts: In easy money cycles, the term spread widens to over 220
 In developed markets like the United States or Germany, 2-Year vs 10-Year curve inversions reliably predict recessions. In India, a complete, sustained inversion across the entire curve is rare due to structural regulations:
 
 1. **Statutory Liquidity Ratio (SLR)**: Indian commercial banks are mandated by the RBI to park approximately 18% of their Net Demand and Time Liabilities (NDTL) in approved sovereign securities. This creates permanent captive demand for 5-year to 15-year G-Secs.
-2. **Insurance and Pension Fund Mandates**: Life Insurance Corporation (LIC), EPFO, and private life insurers have massive 30-year contractual pension liabilities, forcing them to absorb 30-year and 40-year government bonds regardless of current inflation rates.
+2. **Insurance and Pension Fund Mandates**: Life Insurance Corporation (LIC), EPFO, and private life insurers have large 30-year pension liabilities, forcing them to absorb 30-year and 40-year government bonds regardless of current inflation rates.
 3. **RBI LAF Interventions**: When short-term money market rates spike above the repo rate corridor, the RBI conducts repo operations or Open Market Operations (OMOs) to inject liquidity, preventing short-term rates from spiraling indefinitely.
 
 Instead of full inversion, Indian macro analysts watch for **Extreme Curve Flattening** (term spread narrowing below 25 bps) or **Localized Kinks** where 1-year to 3-year yields temporarily exceed 5-year yields.

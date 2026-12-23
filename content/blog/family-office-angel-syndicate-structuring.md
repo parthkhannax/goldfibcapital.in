@@ -9,6 +9,7 @@ cluster: family-office
 level: advanced
 order: 15
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - family office angel syndicate india
 - sebi category 1 angel fund structuring
@@ -51,6 +52,9 @@ cta:
   body: Goldfib Capital provides syndicate leads and family offices with quantitative
     valuation models, cap table waterfall simulations, and startup due diligence frameworks.
   subject: Angel syndicate structuring enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 Early-stage startup investing in India has matured from informal angel cheques written by individual promoters into institutionalized **Angel Syndicates**. 
@@ -74,6 +78,10 @@ data:
   - ["Pvt Ltd SPV Min Practical Ticket", 500]
 caption: "SEBI Angel Funds carry higher annual administration overhead but provide tax pass-through and a clean single-entity cap table line."
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 56 → 92. Check the current text before you file.
+:::
 
 ## The Two Syndication Conduits
 
@@ -155,7 +163,7 @@ Syndicate leads typically adopt a **"No Fee, 20% Carry"** model:
 
 To run a professional family office angel syndicate:
 1. **Partner with an Umbrella Angel AIF**: Rather than incorporating an independent Cat 1 AIF from scratch (which costs ₹25L+ and takes 6 months for SEBI approval), partner with established institutional umbrella platforms (such as LetsVenture, AngelList India, or Inflection Point Ventures) that provide plug-and-play scheme filings in under 7 days.
-2. **Draft a Comprehensive Deal Memorandum**: Present co-investors with an institutional investment memo containing a falsifiable thesis, valuation comps against public peers, cap table anti-dilution terms, and explicit exit scenarios.
+2. **Write a Deal Memorandum**: Present co-investors with an institutional investment memo containing a falsifiable thesis, valuation comps against public peers, cap table anti-dilution terms, and explicit exit scenarios.
 3. **Secure Lead Governance Rights**: Negotiate board observer seats, information rights, and Most Favored Nation (MFN) status on behalf of the syndicate, protecting minority investors across future financing rounds.
 
 By institutionalizing startup syndication through regulated Angel Fund structures, family offices monetize proprietary deal flow, build deep ecosystem influence, and generate outsized carried interest alpha.

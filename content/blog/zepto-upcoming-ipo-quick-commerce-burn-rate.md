@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 13
 date: 2026-10-13
+updated: '2026-12-23'
 keywords: [Zepto IPO, Zepto valuation, quick commerce unit economics India, Zepto dark store breakeven, Zepto vs Blinkit, pre-IPO tech India]
 answer: "Zepto's upcoming public listing represents a pure-play test of standalone quick commerce in India. Raising over $1 billion in pre-IPO funding rounds at a $5 billion valuation, Zepto's path to public markets depends on pushing mature dark store contribution margins past 3% through advertising take-rates and non-grocery category expansion."
 takeaways:
@@ -26,7 +27,14 @@ cta:
   heading: "Evaluating quick commerce and hyper-growth consumer tech?"
   body: "Goldfib models dark store cohort ramp-ups, rider delivery payout structures, and platform ad monetization for institutional investors assessing tech IPOs."
   subject: "Quick commerce teardown enquiry"
+sources:
+  - title: "Zepto IPO status, PL India"
+    url: https://www.plindia.com/news/zepto-takes-the-confidential-ipo-route-key-things-to-know/
 ---
+
+::: note Status: not listed as of December 2026
+Zepto filed confidentially in December 2025 and filed an updated draft in June 2026. The issue was then reported to be on hold, and no dates have been announced. Check the latest filing before relying on the issue details below.
+:::
 
 When Zepto—founded by Aadit Palicha and Kaivalya Vohra in 2021—announced its preparations for an Indian public listing after raising over $1 billion in successive growth rounds, it formalized quick commerce as the defining consumer-tech battleground of the decade.
 
@@ -120,7 +128,7 @@ Consumer brands (Unilever, Nestlé, Coca-Cola, D2C startups) eagerly bid for top
 - **Banner Takeovers**: App homepage banners charge thousands of rupees per thousand impressions (CPM).
 - **Sampling Programs**: Brands pay Zepto to drop free trial sachets of new cosmetics or snacks into customers' delivery bags.
 
-Advertising revenue carries gross margins exceeding 85%. If Zepto can scale its ad take-rate from 2.8% toward 4.5% of GMV, ad revenue alone could fund corporate corporate overheads, unlocking consolidated GAAP profitability.
+Advertising revenue carries gross margins exceeding 85%. If Zepto can scale its ad take-rate from 2.8% toward 4.5% of GMV, ad revenue alone could fund corporate overheads and bring the group to profit.
 
 ## The Zepto Cafe Weapon: Capturing Ready-to-Eat Food Margins
 

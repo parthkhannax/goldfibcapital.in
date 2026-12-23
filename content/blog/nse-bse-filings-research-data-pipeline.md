@@ -8,6 +8,7 @@ cluster: automation
 level: advanced
 order: 2
 date: 2026-10-03
+updated: '2026-12-23'
 keywords: [NSE BSE filings data, corporate announcements India, XBRL financial data India, research data pipeline, quarterly results data India, shareholding pattern data]
 answer: "A research data pipeline for Indian equities collects exchange filings (results, annual reports, shareholding patterns, transcripts and announcements) on a schedule. It stores the raw documents unchanged, extracts structured data into a database with source references, verifies material figures, and feeds models, screens and alerts. Use licensed vendors or official exchange channels for data, and follow each source's terms of use."
 takeaways:
@@ -157,6 +158,6 @@ Whatever is still flagged goes to an analyst, who checks it against the source p
 
 Most teams end up blending: vendor data for deep, clean history, and their own extraction for timely and text-based data such as guidance, related-party transactions and pledge events.
 
-## What it unlocks
+## What you can do with it
 
 Once the data layer is reliable, the rest of the research stack becomes cheap. Screens run in seconds. [Pledge monitors](/blog/promoter-pledging-shareholding-signals/) update themselves. [Transcript trackers](/blog/earnings-call-transcript-analysis-india/) fill as calls are filed. Analysts can spend the week on the judgement work described in our [guide to AI and research automation](/blog/ai-investment-research-automation-india/).

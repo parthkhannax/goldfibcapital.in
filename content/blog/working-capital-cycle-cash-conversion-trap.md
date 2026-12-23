@@ -10,6 +10,7 @@ cluster: research
 level: intermediate
 order: 36
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - cash conversion cycle indian equities
 - working capital deterioration corporate insolvency
@@ -125,7 +126,7 @@ caption: "Sector working capital spectrum: Retail giants operate on negative cyc
 Companies operating with a **negative cash conversion cycle** enjoy a powerful economic moat. By collecting upfront cash from retail customers while paying vendors 60 days later, suppliers fund the company's daily operations. Every 10% increase in revenue automatically produces surplus float cash, eliminating the need for short-term working capital bank debt.
 
 ### The EPC and Infra Liquidity Trap
-Conversely, infrastructure and EPC contractors suffer from structurally stretched cycles. Between performance retention money (typically 10% of contract value withheld until defect liability periods expire), unbilled milestone revenue, and slow government invoice clearances, cash conversion frequently surpasses 180 days. A minor spike in raw material steel prices or interest rates quickly plunges the company into negative cash flow.
+Conversely, infrastructure and EPC contractors have long cycles. Between performance retention money (typically 10% of contract value withheld until defect liability periods expire), unbilled milestone revenue, and slow government invoice clearances, cash conversion frequently surpasses 180 days. A minor spike in raw material steel prices or interest rates quickly plunges the company into negative cash flow.
 
 ```viz
 type: quadrant

@@ -9,6 +9,7 @@ cluster: automation
 level: advanced
 order: 23
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - algorithmic portfolio rebalancing pms
 - tax loss harvesting algorithm india
@@ -56,11 +57,14 @@ cta:
     trade optimizers, and automated PMS model replication systems for Indian fund
     managers.
   subject: Portfolio rebalancing automation enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 Managing an institutional Portfolio Management Service (PMS) with 300 individual client demat accounts is an operational minefield. When a portfolio manager decides to trim a rally in an industrial compounder from 8% to 5% and allocate the proceeds into a new financial services initiation, executing this manually across hundreds of accounts takes days.
 
-Discretionary execution creates massive **Account Dispersion**: early clients receive fills at advantageous prices, while later accounts suffer slippage, resulting in widely diverging returns across the same investment mandate.
+Discretionary execution creates **account dispersion**: early clients receive fills at advantageous prices, while later accounts suffer slippage, resulting in widely diverging returns across the same investment mandate.
 
 Furthermore, manual trading ignores **Tax Friction**. Rebalancing without considering the holding period of individual stock lots triggers unnecessary Short-Term Capital Gains (STCG at 20%) when holding a position for just three additional weeks would qualify it for Long-Term Capital Gains (LTCG at 12.5%).
 
@@ -77,6 +81,10 @@ data:
   - ["Automated Algorithmic Optimization", 0.2]
 caption: "Manual rebalancing introduces up to 400 basis points of unforced performance drag through execution delay, tax friction, and unnecessary turnover."
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 45 → 67. Check the current text before you file.
+:::
 
 ## Dynamic Tolerance Bands vs Calendar Schedules
 
@@ -155,6 +163,6 @@ Automated rebalancing engines solve dispersion by **Order Aggregation and Trade 
 - A single parent order is routed to exchange terminals using Volume-Weighted Average Price (VWAP) execution algorithms to prevent moving the market.
 - Fills are allocated pro-rata across client accounts at the exact weighted average executed price, ensuring zero performance divergence across accounts.
 
-By replacing manual spreadsheets with an algorithmic rebalancing engine, fund managers eliminate operational friction, reduce tax leakage, and deliver institutional-grade portfolio execution.
+A rebalancing engine replaces the spreadsheet step. The gains are fairer fills across accounts, fewer avoidable short-term gains and a record of why each order was sized as it was.
 
 To understand how this integrates into fund administration, read our guide on [PMS & AIF Operations Tech Stack Automation](/blog/pms-aif-operations-automation-tech-stack/) and [SEBI Compliance and Risk Monitoring Automation](/blog/sebi-compliance-risk-monitoring-automation/).

@@ -9,6 +9,7 @@ cluster: research
 level: intermediate
 order: 38
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - auditing nbfc balance sheets india
 - stage 3 gross npa provision coverage ratio
@@ -165,6 +166,6 @@ Under RBI Master Directions, institutional analysts inspect the **Structural Liq
 
 <p>Automating financial sector due diligence? <strong><a href="/contact/">Connect with Goldfib Capital</a></strong> to deploy automated NBFC screening models, ALM bucket analyzers, and credit provisioning audit tools.</p>
 
-By enforcing rigorous balance sheet analysis and verifying ALM durability, institutional investors navigate Indian financial cycles with fortified downside protection.
+Checking asset quality and the maturity match between assets and liabilities will not predict a credit cycle, but it shows which lenders can survive one.
 
 For related frameworks, read our guide on [Analyzing Contingent Liabilities in Indian Annual Reports](/blog/analyzing-contingent-liabilities-notes-accounts/) and [Forensic Accounting Checklist for Indian Equities](/blog/forensic-accounting-checklist-indian-equities/).

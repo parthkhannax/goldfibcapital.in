@@ -9,6 +9,7 @@ cluster: research
 level: advanced
 order: 36
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - reverse dcf valuation model india
 - implied growth rate calculation python
@@ -63,7 +64,7 @@ The model did not reveal truth; it merely reverse-engineered the analyst's preex
 
 Elite institutional investors flip the equation using a **Reverse DCF Model**.
 
-Instead of guessing future cash flows to determine price, a Reverse DCF takes the **current market price as an indisputable fact** and solves backward to answer a profound question: 
+Instead of guessing future cash flows to determine price, a Reverse DCF takes the **current market price as given** and solves backward to answer one question: 
 > *"What level of operational compounding must this business deliver over the next decade to justify the price investors are paying today?"*
 
 ```viz

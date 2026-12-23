@@ -10,6 +10,7 @@ cluster: investor-tax
 level: intermediate
 order: 45
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - foreign tax credit form 67 india
 - rule 128 income tax foreign tax credit
@@ -56,6 +57,9 @@ cta:
   body: Goldfib Capital builds automated foreign dividend reconciliation tools, IRS
     1042-S parsers, and Form 67 / Schedule FA compliance generators for Indian investors.
   subject: Foreign tax credit automation enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 Under the Reserve Bank of India's Liberalised Remittance Scheme (LRS), thousands of Indian high-net-worth individuals and family offices invest in US technology giants—such as Microsoft, Apple, and Alphabet—via overseas brokerages.
@@ -83,6 +87,10 @@ steps:
     sub: "Report $1,000 gross dividend in Schedule FSI and claim $250 credit in Schedule TR, offsetting Indian tax payable."
     tag: "Zero Double Tax"
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 91 → 160. Check the current text before you file.
+:::
 
 ## The Mechanics of Rule 128 Foreign Tax Credit
 

@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 2
 date: 2026-10-24
+updated: '2026-12-23'
 keywords: [Swiggy IPO, Swiggy valuation, Swiggy vs Zomato, quick commerce unit economics, Instamart dark stores, Blinkit vs Instamart]
 answer: "Swiggy's ₹11,327 crore IPO prices the company at a 30% to 40% discount to Zomato on an EV/Sales basis. While Swiggy's core food delivery business generates positive contribution margins, its overall profitability is weighed down by heavy dark store expansion in Instamart, where Blinkit currently leads in store density and throughput."
 takeaways:
@@ -86,7 +87,7 @@ In quick commerce, however, Instamart must lease dark stores (3,000 to 5,000 sq 
 
 ## Dark Store Network Density: Instamart vs Blinkit
 
-The critical operational moat in quick commerce is store density. Higher density shortens the delivery radius from 3 km to under 1.5 km, which reduces rider turnaround time, lowers fuel costs, and enables riders to deliver 3 to 4 orders per hour instead of 2.
+The main operating advantage in quick commerce is store density. Higher density shortens the delivery radius from 3 km to under 1.5 km, which reduces rider turnaround time, lowers fuel costs, and enables riders to deliver 3 to 4 orders per hour instead of 2.
 
 ```viz
 type: bars
@@ -134,11 +135,11 @@ Beyond food delivery and grocery fulfillment, both players are contesting out-of
 
 Swiggy counters through Dineout, which offers dining discounts, table reservations, and event ticketing. 
 
-While currently contributing under 5% of platform GOV, out-of-home experiences offer structurally higher commission rates (10% to 15%) without the logistical friction of last-mile delivery riders. As urban consumer discretionary spending rises, monetizing weekend leisure activities provides an auxiliary margin cushion.
+While currently contributing under 5% of platform GOV, out-of-home experiences carry higher commission rates (10% to 15%) without the logistical friction of last-mile delivery riders. As urban consumer discretionary spending rises, monetizing weekend leisure activities provides an auxiliary margin cushion.
 
 ## ESOP Costs and Real Operating Cash Flow
 
-A critical adjustment in assessing Swiggy's path to GAAP profitability is accounting for Share-Based Payment (ESOP) expenses. 
+One adjustment to make when assessing Swiggy's path to GAAP profitability is accounting for Share-Based Payment (ESOP) expenses. 
 
 In FY24, Swiggy's share-based compensation stood at over ₹500 crore. While non-cash on the profit and loss statement, ESOPs represent real equity dilution for existing shareholders. When calculating true free cash flow available to equity holders, institutional investors must subtract normalized stock compensation from reported EBITDA.
 
