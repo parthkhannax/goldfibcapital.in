@@ -10,6 +10,7 @@ cluster: investor-tax
 level: intermediate
 order: 43
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - section 54f capital gains exemption indian equities
 - reinvesting ltcg into residential house property
@@ -58,6 +59,9 @@ cta:
     schedules, and Capital Gains Account Scheme (CGAS) allocations for founders and
     HNIs.
   subject: Section 54F equity structuring enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 Following a major liquidity event—such as a company IPO, promoter buyout, or large secondary block sale—Indian founders and high-net-worth individuals (HNIs) face substantial **Long-Term Capital Gains (LTCG) tax liabilities**.
@@ -85,6 +89,10 @@ steps:
     sub: "New residential house must be retained for at least 3 years to prevent revocation of original tax exemption."
     tag: "Lock-In"
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 54 → 82, 54F → 86. Check the current text before you file.
+:::
 
 ## The Mathematical Mechanics: Net Consideration vs Capital Gains
 
@@ -132,7 +140,7 @@ For founders executing liquidity events above ₹10 crore, Section 54F provides 
 
 ## Eligibility Conditions and Operational Traps
 
-To successfully claim Section 54F without facing income tax disallowances, taxpayers must navigate strict statutory conditions:
+To successfully claim Section 54F without facing income tax disallowances, taxpayers must meet these conditions:
 
 1. **The 'One Existing House' Rule**: On the date of selling the shares, the taxpayer must not own more than **one residential house** (apart from the new house being acquired). If the taxpayer already owns two residential flats in their personal name, they are legally disqualified from claiming Section 54F.
 2. **Location Restriction**: The new residential property must be situated in India. Reinvesting in luxury real estate in Dubai, London, or Singapore does not qualify for Section 54F relief.

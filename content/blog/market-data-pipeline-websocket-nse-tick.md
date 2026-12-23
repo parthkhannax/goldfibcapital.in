@@ -11,6 +11,7 @@ cluster: automation
 level: advanced
 order: 30
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - nse websocket market data pipeline python
 - tick level order book reconstruction india
@@ -90,7 +91,7 @@ caption: "Sub-millisecond data pipeline converting high-frequency exchange strea
 
 ## Decoding Binary Tick Packets: Struct vs JSON
 
-High-throughput brokers (such as Zerodha Kite, Dhan, or institutional FIX gateways) do not transmit tick data in human-readable JSON. JSON is too bandwidth-intensive and introduces massive string parsing overhead.
+High-throughput brokers (such as Zerodha Kite, Dhan, or institutional FIX gateways) do not transmit tick data in human-readable JSON. JSON is too bandwidth-intensive and slow to parse.
 
 Instead, ticks are transmitted as **compact binary byte arrays**:
 - A single market packet consists of a 44-byte or 184-byte binary payload containing instrument token, last traded price (multiplied by 100 as an integer), traded quantity, and 5 levels of market depth.

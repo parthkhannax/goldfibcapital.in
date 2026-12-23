@@ -8,6 +8,7 @@ cluster: family-office
 level: intermediate
 order: 11
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - family office real estate india
 - commercial real estate vs reits india
@@ -144,7 +145,7 @@ steps:
 caption: "SEBI's SM REIT framework enforces institutional separation between property ownership, management, and investor distributions."
 ```
 
-## Tax Optimization: Navigating Section 56(2)(xii)
+## Tax: Section 56(2)(xii)
 
 Tax treatment heavily dictates net returns. 
 

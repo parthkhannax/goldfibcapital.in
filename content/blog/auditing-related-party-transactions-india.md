@@ -10,6 +10,7 @@ cluster: research
 level: intermediate
 order: 35
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - auditing related party transactions indian equities
 - section 188 companies act rpt disclosures
@@ -60,7 +61,7 @@ cta:
   subject: RPT forensics automation enquiry
 ---
 
-In Indian capital markets, minority shareholders own an equity claim on reported profits, but promoters frequently control the cash spigots. The most pervasive method of transferring economic wealth from public minority investors to private promoter accounts is through **Related-Party Transactions (RPT)**.
+In Indian capital markets, minority shareholders own an equity claim on reported profits, but promoters frequently control the cash spigots. A common way to move value from minority shareholders to promoters is through **Related-Party Transactions (RPT)**.
 
 Under Section 188 of the Companies Act 2013 and Regulation 23 of SEBI LODR, companies must disclose transactions with related entities in their audited financial reports.
 
@@ -86,7 +87,7 @@ steps:
 
 ## Red Flags in Related-Party Disclosures
 
-When reviewing Note disclosures on Related-Party Disclosures (Ind AS 24), institutional analysts focus on several critical patterns:
+When reviewing Note disclosures on Related-Party Disclosures (Ind AS 24), look for these patterns:
 
 ### 1. Loans and Advances to Step-Down Subsidiaries
 A listed company sets up a subsidiary in Mauritius, Singapore, or the UAE. The parent company remits hundreds of crores under the guise of equity capital or working capital loans. Five years later, the parent company takes an 'impairment charge' on the investment, writing off the asset entirely while the capital remains sheltered abroad.
@@ -133,6 +134,6 @@ To protect client capital from RPT leakage, institutional research desks follow 
 
 <p>Screening Indian companies for related-party governance risks? <strong><a href="/contact/">Connect with Goldfib Capital</a></strong> to deploy automated MCA registry scrapers, beneficial ownership mappers, and corporate governance audit models.</p>
 
-By diligently tracking related-party disclosures and demanding verifiable arm's-length justifications, institutional allocators identify governance red flags before they manifest as catastrophic balance sheet write-downs.
+Track these disclosures every year and ask for evidence of arm's-length pricing. Problems usually show up in the notes before they show up as a write-down.
 
 For further reading on corporate due diligence, see our guides on [Forensic Accounting Checklist for Indian Equities](/blog/forensic-accounting-checklist-indian-equities/) and [Reading an Indian Annual Report Checklist](/blog/reading-indian-annual-report-checklist/).

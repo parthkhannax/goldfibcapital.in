@@ -10,6 +10,7 @@ cluster: automation
 level: intermediate
 order: 32
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - credit rating downgrade alerts automation
 - crisil icra care rating migration matrix
@@ -58,7 +59,7 @@ cta:
 
 In fixed-income and private debt investing in India, capital preservation is the absolute priority. While an equity investor can absorb volatility, a credit investor receives only a fixed coupon with 100% downside risk on principal default.
 
-The collapses of IL&FS, DHFL, Reliance Capital, and Yes Bank demonstrated that **credit rating downgrades happen violently**. Issuers rated AAA or AA+ frequently plummeted to D (Default) within a matter of weeks, freezing liquidity and inflicting catastrophic write-offs on debt funds and family office balance sheets.
+The collapses of IL&FS, DHFL, Reliance Capital, and Yes Bank demonstrated that **credit rating downgrades happen violently**. Issuers rated AAA or AA+ were cut to D (default) within weeks, which froze liquidity and forced write-offs at debt funds and family office balance sheets.
 
 To protect portfolios, institutional credit desks build **Automated Credit Rating Surveillance and Migration Engines**.
 

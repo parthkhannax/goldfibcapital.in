@@ -8,6 +8,7 @@ cluster: research
 level: beginner
 order: 2
 date: 2026-10-03
+updated: '2026-12-23'
 keywords: [analyst coverage India, small cap research India, under-researched stocks, uncovered stocks NSE BSE, small cap mispricing]
 answer: "Most of India's several thousand listed companies get little or no sell-side coverage, because broker research is paid for by trading commissions and institutional interest, both of which concentrate in the largest few hundred stocks. Uncovered companies are priced on less information. That gap produces mispricing in both directions, so investors who do primary research there can find an edge."
 takeaways:
@@ -133,4 +134,4 @@ Our guide to [promoter pledging and shareholding signals](/blog/promoter-pledgin
 
 ## What this means for family offices
 
-For a family office with a long horizon and patient capital, the coverage gap is structurally attractive. Liquidity constraints that stop large funds matter less if you can hold for years. The binding constraint is research capacity, which is exactly the resource that is expensive to build in-house. Our breakdown of [what a research desk costs in India](/blog/research-desk-cost-india/) puts numbers on that trade-off.
+For a family office with a long horizon and patient capital, the coverage gap is an advantage. Liquidity constraints that stop large funds matter less if you can hold for years. The binding constraint is research capacity, which is exactly the resource that is expensive to build in-house. Our breakdown of [what a research desk costs in India](/blog/research-desk-cost-india/) puts numbers on that trade-off.

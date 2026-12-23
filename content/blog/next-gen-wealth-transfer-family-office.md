@@ -9,6 +9,7 @@ cluster: family-office
 level: intermediate
 order: 16
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - next gen wealth transfer india
 - family office succession planning
@@ -87,7 +88,7 @@ caption: "A 15-year developmental pathway transforming young heirs into discipli
 
 The most effective vehicle for teaching capital allocation is the **Shadow Investment Committee**.
 
-Promoters often make the mistake of either excluding heirs completely from financial decisions until retirement or suddenly thrusting them into board seats where their lack of experience causes catastrophic capital losses.
+Promoters often make the mistake of either excluding heirs completely from financial decisions until retirement or suddenly thrusting them into board seats where their lack of experience causes large losses.
 
 The Shadow IC bridges this divide:
 - **Live Deal Exposure**: Next-Gen members receive identical virtual data rooms (VDRs), pitch decks, and financial models as the senior Family Investment Committee.

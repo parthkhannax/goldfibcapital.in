@@ -10,6 +10,7 @@ cluster: research
 level: intermediate
 order: 37
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - order book to bill ratio indian capital goods
 - epc execution velocity revenue visibility
@@ -61,7 +62,7 @@ cta:
 
 In industrial manufacturing, defense, railway systems, and engineering, procurement, and construction (EPC), headline revenue represents only past execution. Forward equity valuations depend heavily on **Order Book Visibility and Execution Velocity**.
 
-Retail investors frequently make the mistake of celebrating massive headline order wins announced on stock exchanges. However, an order book is simply a promise of future business.
+Large order wins announced to the exchanges get attention, but they say little on their own. However, an order book is simply a promise of future business.
 
 If orders are poorly priced, lack inflation escalation protections, or sit stalled due to land acquisition delays, an expanding order book can become a trap rather than a growth engine.
 
@@ -102,7 +103,7 @@ data:
 caption: "Sector book-to-bill benchmarks: Defense and naval shipbuilders maintain 4x to 5x backlogs due to 5-year production cycles; civil EPC runs on shorter 2.5x cycles."
 ```
 
-When evaluating this ratio, institutional analysts look for critical nuances:
+When evaluating this ratio, check the following:
 - **Execution Runway**: A 3.0x ratio means the company has three years of revenue visibility assuming execution proceeds on schedule.
 - **Overheating Bottlenecks**: When the ratio exceeds 5.0x in standard civil EPC, the company's non-fund-based bank guarantee limits are typically exhausted, forcing them to sub-contract work at lower margins.
 - **Order Depletion Risk**: A ratio below 1.5x indicates that order intake is failing to replenish executed work, foreshadowing top-line contraction within 12 to 18 months.

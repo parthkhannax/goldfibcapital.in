@@ -11,6 +11,7 @@ cluster: family-office
 level: intermediate
 order: 18
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - section 8 company vs charitable trust
 - family philanthropy structuring india
@@ -57,6 +58,9 @@ cta:
   body: Goldfib Capital provides institutional family offices with philanthropic governance
     charters, impact measurement frameworks, and endowment investment policy models.
   subject: Philanthropy structuring enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 Philanthropy among Indian business families has transitioned from ad-hoc religious donations and school sponsorships into institutionalized **Family Endowments and Strategic Foundations**.
@@ -79,6 +83,10 @@ data:
 caption: "Section 8 companies carry slightly higher setup formality but deliver vastly superior operational speed, corporate transparency, and asset mobility."
 ```
 
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 80G → 133. Check the current text before you file.
+:::
+
 ## The Legal Comparison: Trusts vs Section 8 Companies
 
 ### 1. The Public Charitable Trust (The Legacy Model)
@@ -88,7 +96,7 @@ Historically, Indian business families formed public trusts governed by state-le
 
 ### 2. The Section 8 Company (The Institutional Standard)
 Codified under Section 8 of the Companies Act, 2013, this entity is an incorporated limited liability company formed for promoting commerce, art, science, education, charity, or environmental protection, where profits are applied solely toward promoting its objects.
-- **National Recognition**: Regulated directly by the Ministry of Corporate Affairs (MCA), a Section 8 company operates seamlessly across all Indian states without requiring state-level Charity Commissioner clearances.
+- **National Recognition**: Regulated directly by the Ministry of Corporate Affairs (MCA), a Section 8 company can operate in all Indian states without requiring state-level Charity Commissioner clearances.
 - **Board Governance**: Operates with a formal Board of Directors, audited balance sheets, and standardized annual MCA filings, providing institutional credibility for corporate donors and international partners.
 
 ```viz

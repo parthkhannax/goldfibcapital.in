@@ -9,6 +9,7 @@ cluster: family-office
 level: intermediate
 order: 14
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - multi family office vs single family office
 - sfo vs mfo cost comparison india
@@ -55,7 +56,7 @@ cta:
   subject: SFO operating model enquiry
 ---
 
-Following a major corporate liquidity event—such as an IPO, private equity buyout, or strategic promoter stake sale—business families confront a crucial organizational decision: should they build a dedicated **Single Family Office (SFO)** or engage an established **Multi-Family Office (MFO)**?
+After an IPO, buyout or stake sale, a business family has to decide: should it build a dedicated **Single Family Office (SFO)** or engage an established **Multi-Family Office (MFO)**?
 
 The temptation for newly liquid promoters is often to immediately lease prime commercial office space in Mumbai or Gurugram, hire an expensive Chief Investment Officer (CIO) from a bulge-bracket private bank, and assemble an internal team of analysts and accountants.
 
@@ -78,7 +79,7 @@ caption: "Full in-house SFOs cost upwards of ₹4 crore annually; hybrid models 
 
 ## The Single Family Office Budget Breakdown
 
-Operating an institutional-grade SFO requires hiring senior financial talent capable of competing with buy-side institutional funds. Budgeting for an in-house desk covers three main cost buckets:
+Running a good SFO requires hiring senior financial talent capable of competing with buy-side institutional funds. Budgeting for an in-house desk covers three main cost buckets:
 
 ```viz
 type: donut

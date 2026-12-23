@@ -9,6 +9,7 @@ cluster: automation
 level: advanced
 order: 33
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - automated dcf financial model python
 - xbrl financial statement extraction india
@@ -118,4 +119,4 @@ Automating model creation does not eliminate the analyst; it elevates them.
 
 Instead of acting as human data-entry clerks, research analysts receive a pre-built, audit-verified financial model within minutes of an earnings release. They can immediately focus on testing **variant growth theses**, assessing capacity utilization bottlenecks, and stress-testing capital allocation discipline.
 
-To explore the nuances of DCF valuation in emerging markets, read our comprehensive guide on [DCF Valuation for Indian Companies: Cost of Equity and the Terminal Value Trap](/blog/dcf-valuation-indian-companies/) and [How to Read an Indian Annual Report Like a Buy-Side Analyst](/blog/reading-indian-annual-report-checklist/).
+For the valuation method itself, read [DCF Valuation for Indian Companies: Cost of Equity and the Terminal Value Trap](/blog/dcf-valuation-indian-companies/) and [How to Read an Indian Annual Report Like a Buy-Side Analyst](/blog/reading-indian-annual-report-checklist/).

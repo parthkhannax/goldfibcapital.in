@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 3
 date: 2026-10-23
+updated: '2026-12-23'
 keywords: [NTPC Green Energy IPO, NTPC Green valuation, renewable energy IPO India, solar PPA tariffs, Adani Green vs NTPC Green, PSU energy transition]
 answer: "NTPC Green Energy's ₹10,000 crore 100% fresh issue funds massive capacity expansion toward 19 GW by FY27. Backed by sovereign-grade parentage, its core advantage lies in an ultra-low borrowing cost of ~7.5%. However, valuations above 35x EV/EBITDA compress the margin of safety given capped PPA tariffs and state discom payment delays."
 takeaways:
@@ -97,7 +98,7 @@ caption: "Deleveraging immediately reduces annual interest expense by over ₹55
 
 Deploying ₹7,500 crore directly into debt retirement transforms NGEL's balance sheet, dropping its net debt-to-equity ratio from over 3.2x to below 1.5x post-issue. 
 
-This newly unlocked borrowing headroom is essential: constructing the 11 GW pipeline requires roughly ₹55,000 crore of cumulative capital expenditure over the next three fiscal years.
+The extra borrowing room matters: constructing the 11 GW pipeline requires roughly ₹55,000 crore of cumulative capital expenditure over the next three fiscal years.
 
 ::: note PPA Counterparty Health Matters
 While SECI and NTPC Limited (acting as power intermediaries) offer guaranteed tripartite payment security mechanisms backed by RBI allocations to states, direct power purchase agreements with state discoms (such as in Tamil Nadu, Telangana, or Andhra Pradesh) carry structural payment cycle risks of 90 to 180 days.

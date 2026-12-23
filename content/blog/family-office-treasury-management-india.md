@@ -10,6 +10,7 @@ cluster: family-office
 level: intermediate
 order: 17
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - family office treasury management india
 - treasury bill 91 day yield rbi
@@ -54,6 +55,9 @@ cta:
   body: Goldfib Capital builds customized treasury cash-laddering models, yield-spread
     monitors, and post-tax return optimizers for Indian family offices.
   subject: Treasury yield optimization enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 Holding substantial cash on an Indian family office balance sheet is often viewed as a prudent virtue. In reality, unallocated liquidity held in standard current accounts or traditional fixed deposits represents a silent, guaranteed destruction of purchasing power.
@@ -74,6 +78,10 @@ data:
   - ["Corporate Current Account", 0.0]
 caption: "Post-tax yield reality: Equity arbitrage funds deliver 150 bps of superior net post-tax yield compared to traditional liquid funds and fixed deposits."
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 112A → 198. Check the current text before you file.
+:::
 
 ## The Three Tiers of Family Office Treasury
 

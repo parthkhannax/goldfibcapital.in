@@ -8,6 +8,7 @@ cluster: family-office
 level: intermediate
 order: 5
 date: 2026-10-10
+updated: '2026-12-23'
 keywords: [accredited investor India, SEBI accredited investor, qualified investor India, accredited investor eligibility, AIF minimum investment, PMS minimum investment, qualified purchaser India]
 answer: "India's equivalent of a US qualified investor is the SEBI accredited investor. Individuals and HUFs qualify with annual income of at least ₹2 crore, or net worth of at least ₹7.5 crore with ₹3.75 crore in financial assets, or ₹1 crore income plus ₹5 crore net worth. Accreditation, issued by KRA subsidiaries for up to three years, can unlock lower minimum tickets in AIFs and PMS and access to accredited-investor-only schemes."
 takeaways:
@@ -137,7 +138,7 @@ Accreditation is useful if you already plan to invest in AIFs or PMS and want fl
 
 India's thresholds are lower in absolute terms but high relative to median incomes. The design choice that stands out is the financial-asset condition, which excludes families whose wealth sits mostly in property or a private business.
 
-## The products accreditation unlocks
+## What accreditation gives you access to
 
 **Category I AIFs** invest in startups, early-stage companies, social ventures and infrastructure. **Category II AIFs** include private equity, private credit and real estate funds. **Category III AIFs** run hedge-fund style strategies, including long-short equity, using leverage within limits. **PMS** gives you a separately managed portfolio of listed securities held in your own name.
 

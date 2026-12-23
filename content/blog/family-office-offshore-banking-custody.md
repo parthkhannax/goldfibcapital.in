@@ -11,6 +11,7 @@ cluster: family-office
 level: advanced
 order: 21
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - offshore custodian selection family office
 - ubs vs jp morgan private bank custody
@@ -99,10 +100,10 @@ caption: "US custodians dominate on execution speed and liquidity lending; Swiss
 ```
 
 ### 1. Balance Sheet Safety and Tier-1 Capital Ratios
-In the post-Credit Suisse era, counterparty risk cannot be ignored. Family offices scrutinize the custodian's **Common Equity Tier 1 (CET1) Ratio** and credit ratings (Moody's / S&P). Swiss pure-play private banks (like Lombard Odier) operate with exceptionally high CET1 ratios exceeding 28%—more than double regulatory requirements—because they engage in zero commercial corporate lending or speculative proprietary trading.
+In the post-Credit Suisse era, counterparty risk cannot be ignored. Family offices scrutinize the custodian's **Common Equity Tier 1 (CET1) Ratio** and credit ratings (Moody's / S&P). Swiss pure-play private banks (like Lombard Odier) report CET1 ratios above 28%—more than double regulatory requirements—because they engage in zero commercial corporate lending or speculative proprietary trading.
 
 ### 2. Multi-Currency Lombard Credit Facilities
-A premier advantage of tier-one global custody is **Lombard Lending**. Promoters can pledge a diversified portfolio of US equities and sovereign bonds to draw down credit lines in USD, EUR, GBP, or AED at rates pegged to SOFR plus a tight spread (typically **SOFR + 90 to 140 basis points**).
+One benefit of a large global custodian is **Lombard Lending**. Promoters can pledge a diversified portfolio of US equities and sovereign bonds to draw down credit lines in USD, EUR, GBP, or AED at rates pegged to SOFR plus a tight spread (typically **SOFR + 90 to 140 basis points**).
 - This provides instant liquidity for opportunistic investments without forcing the sale of long-term compounding assets, avoiding taxable capital gains realization.
 
 ### 3. Sub-Custody Chains and Settlement Friction

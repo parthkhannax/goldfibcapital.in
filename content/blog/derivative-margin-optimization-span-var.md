@@ -9,6 +9,7 @@ cluster: automation
 level: advanced
 order: 34
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - span margin optimization nse derivatives
 - exposure margin calculation f&o india
@@ -112,7 +113,7 @@ An additional non-risk-based statutory buffer mandated by SEBI—typically 3% of
 A common reason algorithmic desks trigger peak margin penalties is **incorrect execution order sequencing**.
 
 Consider an options desk entering an **Iron Condor** (selling an out-of-the-money call and put while buying further out-of-the-money long wings for protection):
-- **The Wrong Sequence**: The algorithm routes the sell orders first. For 100 milliseconds, the portfolio holds **naked short options**, requiring ₹2.4 lakh per pair in full SPAN margin. If an exchange snapshot hits during this microsecond, the account suffers a massive margin shortfall penalty.
+- **The Wrong Sequence**: The algorithm routes the sell orders first. For 100 milliseconds, the portfolio holds **naked short options**, requiring ₹2.4 lakh per pair in full SPAN margin. If an exchange snapshot hits at that moment, the account is charged a margin shortfall penalty.
 - **The Automated Sequencer**: The engine routes the **long protective wing orders first**. Once the hedges confirm execution on the exchange, the short orders are released. The clearing corporation immediately recognizes the spread, capping the required margin at ₹65,000.
 
 <p>CTA</p>

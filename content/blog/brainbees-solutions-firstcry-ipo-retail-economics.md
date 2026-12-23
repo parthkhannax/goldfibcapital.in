@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 9
 date: 2026-10-17
+updated: '2026-12-23'
 keywords: [FirstCry IPO, Brainbees Solutions valuation, maternal baby care retail India, FirstCry store unit economics, GlobalBees rollup, retail IPO India]
 answer: "Brainbees Solutions' ₹4,194 crore IPO brought India's dominant baby and mother care platform to the public market. While its domestic retail and online flywheel generates positive adjusted EBITDA, heavy international expansion in Saudi Arabia and the UAE alongside rollup entity GlobalBees continues to drag consolidated GAAP profitability."
 takeaways:
@@ -61,7 +62,7 @@ steps:
 caption: "Acquiring parents at childbirth creates a predictable 5-to-8 year customer spending lifecycle with minimal digital ad CAC."
 ```
 
-This acquisition engine keeps FirstCry's blended marketing expense below 8% of revenue—a stark contrast to pure D2C platforms that spend 30%+ of revenue on performance marketing.
+This acquisition engine keeps FirstCry's blended marketing expense below 8% of revenue—compared with pure D2C platforms that spend 30%+ of revenue on performance marketing.
 
 ## Financial Architecture: India Multi-Channel vs International Burn
 
@@ -138,7 +139,7 @@ Institutional investors must audit inventory days and gross margin return on inv
 
 ## Anchor Book Confidence and Sovereign Wealth Allocations
 
-FirstCry's IPO was notable for the exceptional pedigree of its anchor investor book. Brainbees raised ₹1,886 crore from 71 anchor institutions, including the Abu Dhabi Investment Authority (ADIA), Government of Singapore (GIC), Nomura, and Fidelity, alongside leading domestic mutual funds like SBI MF and ICICI Prudential MF.
+FirstCry's IPO was notable for who was in its anchor book. Brainbees raised ₹1,886 crore from 71 anchor institutions, including the Abu Dhabi Investment Authority (ADIA), Government of Singapore (GIC), Nomura, and Fidelity, alongside leading domestic mutual funds like SBI MF and ICICI Prudential MF.
 
 The heavy presence of Middle Eastern sovereign wealth funds provided strategic validation: institutional investors in the Gulf region understand the demographic tailwinds of high birth rates and high disposable incomes in Saudi Arabia and the UAE, signaling confidence in FirstCry's regional playbook.
 

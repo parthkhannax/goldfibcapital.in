@@ -10,6 +10,7 @@ cluster: investor-tax
 level: intermediate
 order: 44
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - set off carry forward capital losses india
 - short term capital loss stcl vs ltcg set off
@@ -54,6 +55,9 @@ cta:
   body: Goldfib Capital builds automated tax-loss harvesting engines and multi-year
     loss offset trackers for family offices and active Indian equity portfolios.
   subject: Tax-loss optimization enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 In equity and derivative investing, losses are an inevitable byproduct of risk-taking. However, professional asset managers and family offices treat losses not merely as trading failures, but as **valuable deferred tax assets**.
@@ -79,6 +83,10 @@ steps:
     sub: "ITR must be filed on or before the due date (July 31 / Oct 31) to preserve carry-forward eligibility."
     tag: "Hard Rule"
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 70 → 108, 71 → 109, 74 → 111, 111A → 196, 112A → 198, 139 → 263. Check the current text before you file.
+:::
 
 ## The Asymmetry Between STCL and LTCL
 
@@ -149,7 +157,7 @@ caption: "Tax asset preservation: Carrying forward a ₹45 lakh bear market loss
 ```
 
 ### The Fatal Deadline Trap: Section 139(3)
-The single most critical procedural requirement in the entire tax code is **timely filing**:
+The requirement people miss most often is **filing on time**:
 - Under Section 80 read with Section 139(3), a taxpayer **cannot carry forward any capital loss or business loss unless the return is filed on or before the statutory due date**.
 - For individual taxpayers not subject to tax audit, this deadline is **July 31**.
 - If an investor suffers a ₹50 lakh trading loss in FY 2025-26, but files their ITR on August 2, 2026 (a belated return under Section 139(4)), **the ₹50 lakh loss cannot be carried forward**. It is permanently extinguished.

@@ -8,6 +8,7 @@ cluster: automation
 level: advanced
 order: 3
 date: 2026-11-02
+updated: '2026-12-23'
 keywords:
   - "pms aif operations automation"
   - "portfolio management trade reconciliation india"
@@ -41,7 +42,7 @@ Operating an institutional Portfolio Management Service (PMS) or Category 3 Alte
 
 As funds scale past ₹100 crore in Assets Under Management (AUM), managing operations via manual Excel workbooks ceases to be a minor nuisance—it becomes an existential regulatory risk. A single missed corporate action, an unrecorded dividend withholding, or a delayed trade break can result in inaccurate Net Asset Value (NAV) strikes, investor disputes, and regulatory penalties from SEBI.
 
-Institutional investment desks are replacing human spreadsheet entry with an **Automated Operations Technology Stack**. This architecture automates the four critical pillars of fund administration: Straight-Through Processing (STP) trade capture, three-way custodian reconciliation, real-time shadow accounting, and automated SEBI regulatory filing.
+Institutional investment desks are replacing human spreadsheet entry with an **Automated Operations Technology Stack**. This architecture automates four parts of fund administration: Straight-Through Processing (STP) trade capture, three-way custodian reconciliation, real-time shadow accounting, and automated SEBI regulatory filing.
 
 ```viz
 type: flow

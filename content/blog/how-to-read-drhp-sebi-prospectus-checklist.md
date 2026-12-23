@@ -8,6 +8,7 @@ cluster: ipo
 level: advanced
 order: 15
 date: 2026-10-26
+updated: '2026-12-23'
 pillar: true
 keywords: [how to read DRHP, SEBI DRHP checklist, draft red herring prospectus analysis, forensic DRHP diligence, buy-side IPO analysis, Indian IPO red flags]
 answer: "A SEBI Draft Red Herring Prospectus (DRHP) spans 400 to 800 pages, but 80% of critical forensic signals hide in five specific sections: restated financial statements, related party transactions, outstanding litigation, promoter share acquisition costs, and the Objects of the Issue. Analysts never read sequentially; they read forensically."
@@ -27,15 +28,22 @@ cta:
   heading: "Need a rapid 48-hour forensic memo on an active DRHP?"
   body: "Goldfib extracts related-party flows, audits restated Ind AS financials, and models dilution metrics for family offices evaluating upcoming listings."
   subject: "DRHP forensic teardown enquiry"
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 When an Indian company files a Draft Red Herring Prospectus (DRHP) with SEBI, it submits a dense, legalistic document frequently exceeding 600 pages. 
 
 Retail investors and media outlets typically read page one: the headline issue size, the names of the marquee investment bankers (Kotak, Morgan Stanley, Axis Capital), and the flattering 'Industry Overview' written by paid consultancy firms like CRISIL, Frost & Sullivan, or Technopak.
 
-Institutional buy-side analysts at top family offices and long-only funds take the opposite approach. They know that a DRHP is a legal liability defense document: every catastrophic risk the promoters and underwriters fear being sued for later is explicitly buried in the small print.
+Institutional buy-side analysts at top family offices and long-only funds take the opposite approach. They know that a DRHP is also a legal defence document: the risks the promoters and bankers could be sued over are disclosed in it, often in the small print.
 
 To extract real investment signal from a prospectus, you must follow a disciplined, non-linear reading order. Here is the 10-step institutional checklist our research desk uses to dissect Indian DRHPs.
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 148 → 280. Check the current text before you file.
+:::
 
 ## The 10-Step Buy-Side Reading Order
 
@@ -120,7 +128,7 @@ For an institutional methodology on auditing corporate accounting notes, review 
 
 ## Step 4: Related Party Transactions (The Drainage Pipe)
 
-Navigate to the **'Related Party Transactions' (RPT)** disclosure note. This is where corporate governance fractures emerge.
+Go to the **'Related Party Transactions' (RPT)** disclosure note. This is where corporate governance fractures emerge.
 
 Look for four specific red flags:
 1. **Promoter Property Leases**: Does the operating company pay exorbitant monthly rent to a private partnership firm owned by the promoter's spouse for corporate headquarters or warehouses?

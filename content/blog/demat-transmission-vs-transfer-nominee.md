@@ -9,6 +9,7 @@ cluster: investor-tax
 level: intermediate
 order: 47
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - demat transmission vs transfer india
 - nominee rights vs legal heir supreme court india
@@ -29,8 +30,8 @@ takeaways:
   Will or Indian succession law.
 - Joint demat accounts with 'Either or Survivor' mandates allow instantaneous transmission
   to the surviving holder upon filing Form Annexure A.
-- For transmissions without nomination or joint holders exceeding ₹5 lakh in market
-  value, a Succession Certificate or Probate is mandatory.
+- Without a nominee or joint holder, larger holdings usually need a succession
+  certificate, letters of administration or a probated or legally valid will.
 faq:
 - q: What is the legal difference between a nominee and a legal heir regarding demat
     shares?
@@ -56,15 +57,20 @@ cta:
   body: Goldfib Capital coordinates depository participant filings, legal heir documentation,
     and corporate share transmissions for Indian business families.
   subject: Demat transmission advisory enquiry
+sources:
+- title: "Probate no longer mandatory, Khaitan & Co"
+  url: https://khaitanco.com/thought-leadership/Probate-no-longer-mandatory-Impact-of-the-Repealing-and-Amending-Act-2025-on-Testamentary-Succession
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
-Following the demise of a family patriarch or substantial equity investor, one of the most critical operational tasks facing executors and family offices is settling listed and unlisted securities.
+When an investor dies, the executors have to move the listed and unlisted securities to the right people.
 
 Millions of shares across CDSL and NSDL demat accounts must be legally and operationally transitioned to the next generation.
 
 However, executors frequently confuse **Demat Transfer** with **Demat Transmission**.
 
-Making this distinction correctly prevents severe depository rejections, months of bureaucratic delays, and contentious courtroom succession battles between appointed nominees and rightful legal heirs.
+Using the wrong process leads to rejected requests, delays and disputes between nominees and heirs.
 
 ```viz
 type: flow
@@ -84,9 +90,13 @@ steps:
     tag: "Tax Impact"
 ```
 
-## Nominee vs Legal Heir: The Critical Legal Distinction
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 47 → 70, 49 → 73. Check the current text before you file.
+:::
 
-The most pervasive misconception in Indian wealth management is the belief that **appointing a nominee on a demat account makes them the legal owner of the shares upon death**.
+## Nominee vs Legal Heir: The Legal Distinction
+
+A common misconception is that **appointing a nominee on a demat account makes them the legal owner of the shares upon death**.
 
 This is legally incorrect:
 
@@ -102,8 +112,8 @@ data:
 caption: "Legal primacy: The Supreme Court has ruled that a nominee holds transmitted shares strictly as a fiduciary trustee for the legal heirs."
 ```
 
-1. **The Role of the Nominee**: The nominee is simply a fiduciary designated by the account holder to facilitate seamless discharge of the shares from the Depository Participant (CDSL/NSDL). The DP transmits the shares into the nominee's demat account to avoid securities remaining in limbo.
-2. **The Rights of the Legal Heir**: The beneficial ownership of the shares belongs exclusively to the legal heirs designated in the deceased's **probated Will**, or, in the absence of a Will, to heirs determined by personal succession laws (Hindu Succession Act, Indian Succession Act).
+1. **The Role of the Nominee**: The nominee is simply a fiduciary designated by the account holder to receive the shares from the Depository Participant (CDSL/NSDL). The DP transmits the shares into the nominee's demat account to avoid securities remaining in limbo.
+2. **The Rights of the Legal Heir**: The beneficial ownership of the shares belongs exclusively to the legal heirs named in the deceased's **will**, or, in the absence of a Will, to heirs determined by personal succession laws (Hindu Succession Act, Indian Succession Act).
 3. **The Conflict**: If a father appoints his eldest son as the sole nominee on his ₹100 crore demat account, but bequeaths his shares equally to his son and daughter in his registered Will, the son **must legally transfer 50% of the shares to his sister**. If he refuses, the daughter can successfully sue in civil court to recover her rightful inheritance.
 
 ## The Operational Mechanics of Transmission
@@ -139,11 +149,11 @@ If the deceased was the sole account holder and had registered a valid nominatio
 - The nominee submits **Form ISR-5 (Transmission Request Form)** along with KYC documents and the death certificate.
 - The DP transmits the portfolio into the nominee's demat account within 15 to 21 days without requiring a succession certificate from court.
 
-### Scenario 3: Sole Holder Without Nomination (The Estate Nightmare)
+### Scenario 3: Sole Holder Without Nomination
 If the deceased failed to register a nominee and the portfolio value exceeds ₹5 lakh (the statutory SEBI threshold):
 - The DP **cannot release the shares** based merely on death certificates or family affidavits.
-- The legal heirs must petition the competent civil court to obtain a **Succession Certificate** (for movable property) or a **Probate of the Will** (in Mumbai, Kolkata, and Chennai presidential areas where probate is mandatory for testamentary transfers of immovable/movable assets).
-- Civil court probate proceedings typically take between **9 and 24 months**, during which the entire portfolio remains frozen—unable to sell shares or rebalance holdings during market drawdowns.
+- The legal heirs must petition the competent civil court to obtain a **Succession Certificate** (for movable property) or rely on the will. Probate used to be compulsory for many wills connected to Mumbai, Kolkata and Chennai. The Repealing and Amending Act, 2025 removed that rule (Section 213 of the Indian Succession Act) in December 2025. Probate is still available, and a depository participant may ask for it or for other proof when a will is disputed.
+- Court proceedings can take many months, and the shares cannot be sold in that time.
 
 ```viz
 type: bars
@@ -159,7 +169,7 @@ caption: "Estate gridlock: Failing to maintain updated nominees or joint holding
 
 ## Post-Transmission Tax Consequences for Legal Heirs
 
-When shares are transmitted to a legal heir or nominee, the tax rules under the Indian Income-tax Act are exceptionally favorable:
+When shares are transmitted to a legal heir or nominee, the tax rules under the Indian Income-tax Act are favourable:
 
 1. **Zero Tax at Transmission**: Under **Section 47(iii)**, the transmission of capital assets under a Will or inheritance is not considered a 'transfer', meaning zero income tax or capital gains tax is triggered upon receipt.
 2. **Cost of Acquisition Steps In**: Under **Section 49(1)**, when the legal heir eventually sells the transmitted shares, their cost of acquisition is deemed to be the **original purchase price paid by the deceased**.
@@ -167,6 +177,6 @@ When shares are transmitted to a legal heir or nominee, the tax rules under the 
 
 <p>Managing high-value share transmissions or estate settlements? <strong><a href="/contact/">Connect with Goldfib Capital</a></strong> to streamline depository participant submissions, coordinate probate documentation, and structure succession protocols.</p>
 
-By ensuring every demat account carries a joint survivor mandate and an updated registered nominee, family offices protect their wealth from years of legal gridlock and ensure instant operational continuity.
+Check every demat account now for a current nominee and, where it suits the family, a joint holder. Both take minutes to set up and can save the heirs a court process.
 
 For related frameworks, read our guide on [Demat Account Transfer in India](/blog/demat-account-transfer-india/) and [Next-Gen Wealth Transfer for Family Offices](/blog/next-gen-wealth-transfer-family-office/).

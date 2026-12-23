@@ -10,6 +10,7 @@ cluster: investor-tax
 level: intermediate
 order: 42
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - angel tax abolition section 56 2 viib india
 - unlisted share premium fair market value tax
@@ -54,6 +55,9 @@ cta:
   body: Goldfib Capital designs tax-optimized direct investment structures, unlisted
     cap table models, and regulatory compliance protocols for family offices.
   subject: Unlisted equity structuring enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 For over a decade, Indian venture capital and startup capital formation operated under the shadow of **Section 56(2)(viib) of the Income-tax Act**, colloquially known as the **Angel Tax**.
@@ -81,6 +85,10 @@ steps:
     sub: "Section 56(2)(viib) repealed. Commercial pricing between willing buyers and sellers fully recognized."
     tag: "Structural Reform"
 ```
+
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 56 → 92. Check the current text before you file.
+:::
 
 ## How Angel Tax Distorted Private Capital Formation
 

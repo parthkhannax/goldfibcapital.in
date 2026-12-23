@@ -8,6 +8,7 @@ cluster: family-office
 level: advanced
 order: 1
 date: 2026-11-02
+updated: '2026-12-23'
 keywords:
   - "dubai vs gift city family office"
   - "difc vs gift city ifsca"
@@ -88,7 +89,7 @@ root:
 caption: "Typical hybrid institutional structure: Onshore entities handle domestic operations, GIFT City acts as the dollar deployment vehicle for Indian liquid capital, and the UAE entity holds global intellectual property and real assets."
 ```
 
-For Indian families, the distinction between a regulated fund and an unregulated private holding company is critical. In GIFT City, an FIF must register as a Fund Management Entity (FME) under IFSCA, appoint a qualified Principal Officer, maintain a registered physical office in Gandhinagar, and satisfy minimum net worth criteria. 
+For Indian families, the distinction between a regulated fund and an unregulated private holding company matters. In GIFT City, an FIF must register as a Fund Management Entity (FME) under IFSCA, appoint a qualified Principal Officer, maintain a registered physical office in Gandhinagar, and satisfy minimum net worth criteria. 
 
 In Dubai or Abu Dhabi, a **Single Family Office (SFO)** that exclusively manages proprietary family wealth does not require full commercial fund management licensing. Instead, it operates as an unregulated corporate entity, dramatically lowering recurring regulatory reporting while retaining access to tier-one global custodian banks (UBS, JP Morgan, Lombard Odier).
 
@@ -186,7 +187,7 @@ To defeat POEM challenges, a UAE family office must demonstrate genuine substanc
 
 ## Succession planning: Trusts vs Foundations
 
-Wealth preservation across multiple generations requires robust asset protection against matrimonial claims, commercial creditor actions, and potential reintroduction of Indian inheritance or estate taxes.
+Wealth preservation across multiple generations requires asset protection against matrimonial claims, commercial creditor actions, and potential reintroduction of Indian inheritance or estate taxes.
 
 Under the [Indian Trusts Act, 1882](/blog/investment-memo-template-family-office/), private family trusts are established as unincorporated contracts. While effective domestically, foreign custodians and banks frequently struggle to understand Indian trust deeds, requiring extensive legal opinions for simple demat operations. Furthermore, an Indian trust can be pierced by domestic courts if the settlor retains excessive revocation powers.
 

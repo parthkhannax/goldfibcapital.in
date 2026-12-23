@@ -8,6 +8,7 @@ cluster: ipo
 level: intermediate
 order: 6
 date: 2026-10-20
+updated: '2026-12-23'
 keywords: [Bajaj Housing Finance IPO, Bajaj Housing valuation, housing finance companies India, HFC peer comparison, Bajaj Finance vs Bajaj Housing, price to book HFC]
 answer: "Bajaj Housing Finance's ₹6,560 crore IPO doubled on debut, reaching a Price-to-Book multiple of over 4.0x. While supported by pristine asset quality (GNPA 0.28%) and parental AAA borrowing advantages, prime home loans yield thin Net Interest Margins (3.8%–4.1%), making current valuations vulnerable to return-on-equity mean reversion."
 takeaways:
@@ -120,7 +121,7 @@ To expand RoA toward 3.0%, BHFL is aggressively growing its Developer Finance (c
 
 ## Capital Allocation and Peer Sizing
 
-For family offices and wealth managers choosing between direct financial equities, PMS, and AIF allocations, comparing BHFL with peer options is crucial:
+For family offices and wealth managers choosing between direct financial equities, PMS, and AIF allocations, the peer comparison looks like this:
 
 | Lender | Core Customer Segment | NIM (%) | GNPA (%) | RoE (%) | P/B Multiple |
 | :--- | :--- | :--- | :--- | :--- | :--- |

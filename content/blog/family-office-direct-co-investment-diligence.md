@@ -8,6 +8,7 @@ cluster: family-office
 level: intermediate
 order: 6
 date: 2026-11-02
+updated: '2026-12-23'
 keywords:
   - "family office direct co-investment"
   - "co-investment due diligence playbook"
@@ -64,7 +65,7 @@ caption: "A structured 4-week sprint enabling family offices to evaluate co-inve
 
 ## The Liquidation Waterfall: Who gets paid first?
 
-The single most critical financial model in private equity diligence is the **Liquidation Preference Waterfall**. In a private round, share price is an illusion; the true value of an equity class is governed by its priority ranking upon an exit, acquisition, or liquidation.
+The first model to build in private equity diligence is the **Liquidation Preference Waterfall**. In a private round, share price is an illusion; the true value of an equity class is governed by its priority ranking upon an exit, acquisition, or liquidation.
 
 ```viz
 type: waterfall
@@ -135,7 +136,7 @@ caption: "Essential legal rights that every family office should demand in their
 ```
 
 Every family office must negotiate an independent **Bilateral Side Letter** containing four non-negotiable clauses:
-- **Comprehensive Tag-Along Rights**: If the promoter or lead PE sponsor sells their stake, the family office must have the contractual right to sell its shares at the exact same price and terms on a pro-rata basis.
+- **Tag-Along Rights**: If the promoter or lead PE sponsor sells their stake, the family office must have the contractual right to sell its shares at the exact same price and terms on a pro-rata basis.
 - **Most Favored Nation (MFN) Status**: Ensures that if any other co-investor in the syndicate receives a more favorable side-letter term (such as enhanced information rights or liquidation priority), that right is automatically granted to the family office.
 - **Strict Information & Inspection Rights**: Mandatory contractual delivery of unaudited monthly management information systems (MIS), quarterly board packs, and audited annual financials within 60 days of fiscal year-end.
 - **Qualified IPO Liquidity Demands**: If the company fails to execute a qualified initial public offering (IPO) or strategic trade sale within 48 to 60 months, the investor must have piggy-back registration rights or the ability to demand a strategic sale process.

@@ -9,6 +9,7 @@ cluster: family-office
 level: advanced
 order: 10
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - private credit india family office
 - indian private debt aif category 2
@@ -58,9 +59,9 @@ cta:
 
 Following the collapse of IL&FS in 2018 and the subsequent tightening of Reserve Bank of India (RBI) regulations on non-banking financial companies (NBFCs), traditional Indian commercial banks largely retreated from lending against promoter shares, growth mezzanine financing, and acquisition buyouts.
 
-This retreat created a massive funding vacuum in Indian mid-market corporate finance. **Private Credit** emerged to fill this void. 
+That left many mid-sized companies short of funding. **Private Credit** emerged to fill this void. 
 
-For Indian family offices managing substantial liquid wealth, private credit has evolved into the premier fixed-income replacement. Offering **13.5% to 17.0% gross annualized returns**, contractual quarterly liquidity, and hard asset collateral, private debt delivers predictable yield compounding without the equity market beta of public stocks.
+For Indian family offices managing substantial liquid wealth, private credit is now a common alternative to bonds and deposits. Offering **13.5% to 17.0% gross annualized returns**, contractual quarterly liquidity, and hard asset collateral, private debt delivers predictable yield compounding without the equity market beta of public stocks.
 
 ```viz
 type: waterfall

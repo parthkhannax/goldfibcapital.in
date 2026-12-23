@@ -1,5 +1,5 @@
 // Goldfib Capital · Direct Enquiry & HubSpot Lead Capture Engine
-// Links all email CTAs across the site to HubSpot form fill + persistent lead ledger.
+// Opens the enquiry form for every email link and sends it through leads.js.
 (function () {
   'use strict';
 
@@ -34,11 +34,11 @@
       '<div class="gf-modal-backdrop" data-gf-close></div>' +
       '<div class="gf-modal-card">' +
         '<div class="gf-modal-head">' +
-          '<span class="eyebrow">TALK TO US · GOLDFIB RESEARCH DESK</span>' +
+          '<span class="eyebrow">TALK TO US</span>' +
           '<button class="gf-modal-close" data-gf-close aria-label="Close dialog">&times;</button>' +
         '</div>' +
-        '<h3 id="gf-modal-heading">Start a research discussion</h3>' +
-        '<p class="gf-modal-sub" id="gf-modal-desc">Share your portfolio coverage list or bespoke diligence requirement. A research analyst responds within one working day.</p>' +
+        '<h3 id="gf-modal-heading">Tell us what you need</h3>' +
+        '<p class="gf-modal-sub" id="gf-modal-desc">A few lines are enough. We reply within one working day.</p>' +
         '<form id="gf-enquiry-form" class="gf-form" method="POST" action="#">' +
           '<input type="hidden" name="form_name" value="Goldfib Research Enquiry">' +
           '<input type="hidden" name="page_url" id="gf-hs-url" value="">' +
@@ -51,27 +51,27 @@
           '</div>' +
           '<div class="gf-form-cols">' +
             '<label><span>Full Name <b style="color:var(--gold)">*</b></span>' +
-              '<input type="text" name="firstname" required autocomplete="name" placeholder="Rajesh Singhania">' +
+              '<input type="text" name="firstname" required autocomplete="name" placeholder="Your name">' +
             '</label>' +
             '<label><span>Family Office / Firm</span>' +
-              '<input type="text" name="company" autocomplete="organization" placeholder="Singhania Family Office">' +
+              '<input type="text" name="company" autocomplete="organization" placeholder="Your family office or firm">' +
             '</label>' +
           '</div>' +
           '<div class="gf-form-row">' +
-            '<label><span>Research Scope or Query</span>' +
+            '<label><span>What do you need help with?</span>' +
               '<textarea name="message" id="gf-hs-message" rows="3" placeholder="Tell us about the companies you cover or the research work you need done..."></textarea>' +
             '</label>' +
           '</div>' +
-          '<button type="submit" class="btn gf-submit-btn">Submit Enquiry to Desk →</button>' +
+          '<button type="submit" class="btn gf-submit-btn">Send enquiry →</button>' +
           '<div class="gf-form-foot">' +
-            '<span>Direct buy-side analyst dialogue. No sales sequences or spam.</span>' +
+            '<span>No sales sequence and no spam.</span>' +
             '<a href="#" id="gf-direct-mail" class="gf-direct-mail">Prefer direct email? Launch mail app →</a>' +
           '</div>' +
         '</form>' +
         '<div id="gf-form-success" class="gf-success" hidden>' +
           '<div class="gf-check">&#10003;</div>' +
           '<h4>Enquiry Received</h4>' +
-          '<p>Thank you for reaching out. A research partner from our desk will review your requirement and follow up within one working day.</p>' +
+          '<p>Thank you. We will read it and reply within one working day.</p>' +
           '<button type="button" class="btn ghost small" data-gf-close>Close</button>' +
         '</div>' +
       '</div>' +
@@ -128,7 +128,7 @@
         ? parsed.subject.slice(0, 48) + '...'
         : parsed.subject;
     } else {
-      modal.querySelector('#gf-modal-heading').textContent = 'Start a research discussion';
+      modal.querySelector('#gf-modal-heading').textContent = 'Tell us what you need';
     }
 
     var msgBox = modal.querySelector('#gf-hs-message');
@@ -159,43 +159,24 @@
 
     if (!email) return;
 
-    var lead = {
-      source: 'goldfib_contact_modal',
-      email: email,
-      firstname: name,
-      company: company,
-      message: msg,
-      topic: topic,
-      page_url: location.href,
-      page_title: document.title,
-      timestamp: new Date().toISOString()
-    };
-
-    // 1. Save to client-side lead ledger
-    try {
-      var leads = JSON.parse(localStorage.getItem('goldfib_leads') || '[]');
-      leads.push(lead);
-      localStorage.setItem('goldfib_leads', JSON.stringify(leads));
-    } catch (err) {}
-
-    // 2. Dispatch submission so HubSpot tracking code captures the form fill
-    try {
-      if (window._hsq) {
-        window._hsq.push(['identify', {
-          email: email,
-          firstname: name,
-          company: company
-        }]);
-        window._hsq.push(['trackEvent', {
-          id: 'Goldfib Research Enquiry Submitted',
-          value: topic
-        }]);
+    var button = form.querySelector('button[type=submit]');
+    button.disabled = true;
+    window.gfSendLead({
+      email: email, firstname: name, company: company,
+      message: (topic ? '[' + topic + '] ' : '') + msg
+    }).then(function (sent) {
+      button.disabled = false;
+      if (sent) {
+        form.hidden = true;
+        successCard.hidden = false;
+        return;
       }
-    } catch (hsqErr) {}
-
-    // 3. Display confirmation
-    form.hidden = true;
-    successCard.hidden = false;
+      // Not delivered: hand the visitor a filled-in email instead of a false confirmation.
+      var body = msg + '\n\n' + name + (company ? ', ' + company : '') + '\n' + email;
+      closeModal();
+      window.gfMailRaw('mailto:partners@goldfibcapital.in?subject=' + encodeURIComponent(topic || 'Enquiry for Goldfib Capital') +
+        '&body=' + encodeURIComponent(body));
+    });
   }
 
   window.gfOpenModal = openModal;

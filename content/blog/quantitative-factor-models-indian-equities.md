@@ -8,6 +8,7 @@ cluster: research
 level: advanced
 order: 4
 date: 2026-11-02
+updated: '2026-12-23'
 keywords:
   - "factor investing indian equities"
   - "quantitative factor model nse 500"
@@ -44,7 +45,7 @@ Indian equities present fertile territory for systematic factor investing:
 2. **Structural Growth Disparities**: India's economic expansion generates severe earnings divergence between high-capital-efficiency compounders and capital-destroying cyclical firms.
 3. **Execution Frictions**: Transaction taxes (Securities Transaction Tax / STT) and liquidity bid-ask spreads punish unhedged, high-turnover models, rewarding well-engineered, systematic rebalancing rules.
 
-To build an institutional-grade multi-factor strategy, desks combine three proven factor pillars: **Price Momentum**, **Fundamental Quality**, and **Low Volatility**.
+A multi-factor strategy usually combines three factors: **Price Momentum**, **Fundamental Quality**, and **Low Volatility**.
 
 ```viz
 type: funnel

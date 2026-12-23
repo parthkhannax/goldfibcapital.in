@@ -9,6 +9,7 @@ cluster: automation
 level: intermediate
 order: 26
 date: '2026-11-02'
+updated: '2026-12-23'
 keywords:
 - corporate actions automation india
 - demerger cost of acquisition allocation
@@ -52,11 +53,14 @@ cta:
   body: Goldfib Capital builds automated exchange circular scrapers, demerger cost
     split engines, and dividend reconciliation pipelines for Indian fund desks.
   subject: Corporate actions automation enquiry
+sources:
+- title: "Income-tax Act 1961 to 2025 section mapping, AapTaxLaw"
+  url: https://www.aaptaxlaw.com/income-tax-act-2025/income-tax-act-1961-vs-2025-section-mapping-old-to-new.html
 ---
 
 In Indian equity investing, capital growth does not occur solely through simple share price appreciation. Listed companies continuously execute **Corporate Actions**: stock splits, bonus share issuances, cash dividends, rights issues, and complex multi-entity demergers.
 
-For a portfolio manager managing 50 stocks across hundreds of PMS and AIF client accounts, tracking corporate actions manually from exchange PDF circulars is an operational nightmare. 
+For a portfolio manager managing 50 stocks across hundreds of PMS and AIF client accounts, tracking corporate actions manually from exchange PDF circulars is slow and easy to get wrong. 
 
 A single missed ex-date or an incorrect cost-basis calculation in a spin-off results in inaccurate portfolio Net Asset Values (NAVs), incorrect capital gains calculations on subsequent sales, and severe tax misstatements.
 
@@ -84,7 +88,11 @@ steps:
 caption: "Five-stage automated pipeline managing corporate action data from exchange announcement to final tax ledger reconciliation."
 ```
 
-## Demergers: Navigating Section 49(2C) Cost Splits
+::: note Section numbers changed on 1 April 2026
+This article uses the numbering of the Income-tax Act, 1961, which still applies to income up to 31 March 2026. For income from 1 April 2026 the Income-tax Act, 2025 applies, and the same provisions sit at: 49 → 73. Check the current text before you file.
+:::
+
+## Demergers: Section 49(2C) Cost Splits
 
 Demergers (such as the spin-off of Jio Financial Services from Reliance Industries, or Tata Motors demerging its commercial and passenger vehicle businesses) create enormous accounting complexity.
 
@@ -160,6 +168,6 @@ An automated dividend pipeline executes three-way matching:
 2. **Net Cash Verification**: Ingests custodian bank statement to verify net cash received (Gross - 10% TDS).
 3. **Form 26AS / AIS Cross-Referencing**: Programmatically checks that the corporate issuer has deposited the deducted tax with the government and that the credit appears against the fund's PAN.
 
-By automating corporate action ingestion, cost-basis calculations, and dividend reconciliation, investment desks prevent catastrophic NAV errors and eliminate tax filing discrepancies.
+By automating corporate action ingestion, cost-basis calculations, and dividend reconciliation, investment desks avoid NAV errors and mismatches at tax filing.
 
 To learn more about fund operations infrastructure, read our guide on [PMS & AIF Operations Tech Stack Automation](/blog/pms-aif-operations-automation-tech-stack/) and [Building an NSE/BSE Filings Data Pipeline](/blog/nse-bse-filings-research-data-pipeline/).
