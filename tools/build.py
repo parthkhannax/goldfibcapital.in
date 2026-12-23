@@ -27,29 +27,75 @@ SRC = ROOT / "content" / "blog"
 SITE = "https://goldfibcapital.in"
 EMAIL = "partners@goldfibcapital.in"
 FOUNDER = {"@type": "Person", "name": "Parth Khanna", "jobTitle": "Founder", "url": f"{SITE}/about/",
+           "description": "Founder of Goldfib Capital; Head of Product & Research at Proflex Finance; CFA Level III candidate.",
+           "knowsAbout": ["Indian equity research", "Family office governance", "DRHP forensic analysis", "Financial automation", "SEBI regulations"],
            "sameAs": ["https://www.linkedin.com/in/parthkhanna1/", "https://parthkhannax.github.io/"]}
+ORG_SAME_AS = ["https://www.linkedin.com/in/parthkhanna1/", "https://parthkhannax.github.io/"]
 AUTHOR = {"@type": "Organization", "name": "Goldfib Capital Research", "url": f"{SITE}/about/", "founder": FOUNDER}
 CALL = "https://cal.com/parth-khanna-1/30min"
 
 CLUSTERS = {
-    "ipo": ("IPO & Pre-IPO Intelligence",
-            "Forensic DRHP analysis, valuation multiples, anchor lock-in mechanics and teardowns of recent and upcoming Indian market listings."),
-    "research": ("Institutional Research, Decoded",
-                 "How buy-side-quality research on Indian companies is actually built: standards, sources, signals and valuation."),
-    "automation": ("Research Automation",
-                   "Where software and AI take the grunt work out of research, and where analyst judgement still has to do the job."),
     "family-office": ("Family Office Playbook",
-                      "How Indian family offices organise research, write investment memos and evaluate managers and deals."),
+                      "How Indian family offices organise research, governance, trusts, succession, offshore structures and direct deals."),
+    "funds-aif": ("PMS, AIF, SIF & REITs",
+                  "Institutional due diligence on SEBI-regulated pooled vehicles: AIFs, Specialized Investment Funds, PMS, LVFs, REITs and InvITs."),
+    "research": ("Institutional Research, Decoded",
+                 "How buy-side-quality equity research and forensic accounting on Indian companies are actually built: standards, ratios, Ind AS and valuation."),
+    "sectors": ("India Sector Playbooks",
+                "Unit economics, KPIs, valuation multiples and forensic red flags for 15 major Indian listed sectors."),
+    "ipo": ("IPO & Pre-IPO Intelligence",
+            "Forensic DRHP analysis, SEBI mainboard and SME listing rules, equity capital markets mechanics and teardowns of Indian listings."),
+    "automation": ("Research Automation",
+                   "Where software, XBRL parsers, RAG pipelines and AI take the grunt work out of research, and where analyst judgement still has to do the job."),
     "investor-tax": ("Investor Tax & Accounts",
-                     "Capital gains, ESOPs, AIS and demat mechanics for Indian investors: the paperwork behind every portfolio."),
+                     "Capital gains under the Income-tax Act, 2025, buybacks, ESOPs, trusts, NRIs, AIS and demat mechanics for Indian investors."),
     "markets": ("Markets & Macro, Explained",
-                "Recessions, GDP, inflation, bear markets and volatility, explained with Indian data and what they mean for portfolios."),
+                "RBI policy, GDP, inflation, fixed income, index flows, derivatives microstructure and rupee hedging with Indian data."),
     "talent": ("The Student Research Model",
-               "Why student-led desks work, how quality is controlled, and the skills that make an analyst useful on day one."),
+               "Why student-led desks work, how quality is controlled, training curricula and the skills that make an analyst useful on day one."),
+}
+
+CLUSTER_FAQS = {
+    "family-office": [
+        ("How do Indian family offices structure their investment research?", "Most Indian single-family offices combine a lean internal investment committee with outsourced research desks and automated data pipelines rather than hiring a full multi-analyst team upfront."),
+        ("Can an Indian family office invest overseas legally?", "Yes. Resident family members can invest overseas via the RBI Liberalised Remittance Scheme (LRS, up to USD 250,000 per FY per individual) or through eligible Overseas Direct Investment (ODI) and GIFT City Family Investment Fund (FIF) structures, subject to FEMA rules."),
+    ],
+    "funds-aif": [
+        ("What is the difference between PMS, AIF, and SIF in India?", "PMS offers individual demat-level portfolios with a ₹50 lakh minimum, AIFs are pooled private vehicles (generally ₹1 crore minimum, ₹25 crore for LVFs), and Specialized Investment Funds (SIFs) are mutual-fund-structured active/long-short strategies with a ₹10 lakh PAN-level minimum."),
+        ("What are the key SEBI updates affecting pooled vehicles in 2026?", "Key changes include the Portfolio Managers Regulations, 2026 (effective 1 April 2027), the reduced ₹25 crore minimum for Large Value Funds (LVFs), the AIF Co-Investment Scheme (CIV) framework, and the ₹10 lakh SM REIT structure for rent-yielding real estate."),
+    ],
+    "research": [
+        ("What makes equity research institutional-grade in India?", "Institutional research relies on primary NSE/BSE filings, restated financials, Ind AS footnote checks, cash-flow conversion audits, variant perception against consensus, and transparent valuation sensitivity tables rather than news summaries."),
+        ("Which accounting checks catch most Indian equity blow-ups?", "Cash conversion cycle deterioration, rising related-party receivables, promoter pledging, aggressive capitalization of expenses into CWIP, auditor qualifications in CARO notes, and repeated divergence between consolidated and standalone numbers."),
+    ],
+    "sectors": [
+        ("Why do standard P/E multiples fail across Indian sectors?", "Banks and NBFCs are valued on P/B and RoE, insurers on P/EV and VNB margin, hospitals on EV/EBITDA and ARPOB, power/infra on EV/EBITDA or regulated equity DCF, and SaaS/digital firms on unit economics and EV/Sales or EV/GP."),
+        ("How should analysts compare companies within an Indian sector?", "Track 3–5 sector-specific operating KPIs over a full cycle (5–10 years), normalize for cyclical margins or raw-material spreads, and benchmark cash conversion alongside accounting quality."),
+    ],
+    "ipo": [
+        ("What changed in SEBI SME IPO regulations in December 2026?", "SEBI approved tighter eligibility requiring ₹3 crore average EBITDA over three years (or 75% QIB book-building), a dedicated OFS framework with 1-year holding, revised lock-ins, ₹1 lakh minimum applications, 500 minimum allottees, and single-share secondary trading lots."),
+        ("What should investors check first in an Indian DRHP?", "Start with the Capital Structure, Offer for Sale vs fresh issue split, Related Party Transactions, Contingent Liabilities and Litigation, Restated Cash Flows from Operations versus PAT, and the Basis for Offer Price section."),
+    ],
+    "automation": [
+        ("Which equity research tasks should be automated first?", "Filing ingestion (NSE/BSE XBRL and PDFs), table extraction, contract-note parsing, corporate action adjustments, pledge/bulk-deal monitoring, and recurring shadow NAV reconciliations deliver the highest accuracy and time gains."),
+        ("Where must human analysts stay in the loop?", "Management integrity judgement, evaluating competitive moats, stress-testing terminal assumptions, resolving ambiguous footnote disclosures, and approving final investment memos require human verification."),
+    ],
+    "investor-tax": [
+        ("Which law governs Indian capital gains tax from April 2026?", "The Income-tax Act, 2025 took effect on 1 April 2026. Listed equity STCG (≤12 months) is taxed at 20%, equity LTCG (>12 months) at 12.5% above ₹1.25 lakh per FY, and unlisted shares/property (>24 months) at 12.5% without indexation."),
+        ("How are share buybacks taxed in India in 2026?", "Share buyback proceeds are taxed as capital gains in shareholders' hands (consideration minus acquisition cost), while additional promoter-level anti-arbitrage taxes apply to corporate and non-corporate promoters."),
+    ],
+    "markets": [
+        ("What is the RBI policy repo rate as of December 2026?", "Following its December 2026 MPC meeting, the RBI raised the policy repo rate by 50 bps to 6.00% (SDF 5.75%, MSF and Bank Rate 6.25%) under a calibrated tightening stance."),
+        ("What equity settlement cycles operate on NSE and BSE?", "T+1 is the standard mandatory settlement cycle for Indian cash equities, alongside an optional same-day T+0 settlement cycle covering top stocks by market capitalisation."),
+    ],
+    "talent": [
+        ("How can a student-led equity research desk maintain institutional quality?", "Use standardized memo templates, mandatory primary-source citations, peer fact-checking, automated model audit linters, and senior reviewer sign-off before any output reaches an investment committee."),
+        ("What skills make an Indian equity analyst productive on day one?", "Fluency in reading Indian Annual Reports and DRHPs (Ind AS), building clean three-statement models, pulling NSE/BSE disclosures accurately, writing direct plain-English memos, and basic Python/SQL for filing automation."),
+    ],
 }
 
 LEVELS = {"beginner": "Beginner", "intermediate": "Intermediate", "advanced": "Advanced"}
-SCRIPTS = '<script src="/assets/cal.js?v=2" defer></script>\n<script src="/assets/site.js" defer></script>\n<script src="/assets/leads.js?v=1" defer></script>\n<script src="/assets/mail.js?v=hs3" defer></script>\n<script src="/assets/walkthrough.js?v=hs3" defer></script>\n'
+SCRIPTS = '<script src="/assets/cal.js?v=2" defer></script>\n<script src="/assets/site.js?v=2" defer></script>\n<script src="/assets/leads.js?v=1" defer></script>\n<script src="/assets/mail.js?v=hs3" defer></script>\n<script src="/assets/walkthrough.js?v=hs3" defer></script>\n'
 WT_URL = "/blog/walkthrough/"
 CTA_TEXT = "Get your personalised research report"
 HI_TEXT = "Say hi to Goldfib Capital"
@@ -146,7 +192,7 @@ def head(title, desc, url, extra="", og_type="article"):
 <link rel="alternate" type="application/rss+xml" title="Goldfib Capital Research" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,400;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/article.css?v=hs3">
+<link rel="stylesheet" href="/assets/article.css?v=hs4">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){{
         c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};
@@ -168,8 +214,12 @@ def human_date(d):
 
 def build_article(a, all_articles):
     url = f"{SITE}/blog/{a['slug']}/"
+    hub_url = f"{SITE}/blog/topic/{a['cluster']}/"
     body = render_body(a["body"])
+    chart_count = body.count('<figure class="viz')
+    a["charts"] = chart_count
     words = len(re.sub(r"<[^>]+>", " ", body).split())
+    a["words"] = words
     a["minutes"] = max(4, round(words / 220))
     h2s = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)
 
@@ -195,46 +245,58 @@ def build_article(a, all_articles):
 
     schema = [
         {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["description"],
-         "datePublished": a["date"], "dateModified": a.get("updated", a["date"]), "author": AUTHOR,
-         "publisher": {"@type": "Organization", "name": "Goldfib Capital", "url": f"{SITE}/", "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/logo.svg"}},
-         "mainEntityOfPage": url, "image": f"{SITE}/assets/img/og.png", **({"citation": [x["url"] for x in a["sources"]]} if a.get("sources") else {}), "keywords": ", ".join(a.get("keywords", [])), "articleSection": cname,
-         "about": a.get("keywords", [])[:3], "inLanguage": "en-IN", "wordCount": words,
-         "isPartOf": {"@type": "Blog", "name": "Goldfib Capital Research", "url": f"{SITE}/blog/"}},
+         "datePublished": a["date"], "dateModified": a.get("updated", a["date"]),
+         "author": AUTHOR, "editor": FOUNDER,
+         "publisher": {"@type": "Organization", "name": "Goldfib Capital", "url": f"{SITE}/", "sameAs": ORG_SAME_AS,
+                       "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/logo.svg"}},
+         "mainEntityOfPage": url, "image": f"{SITE}/assets/img/og.png",
+         **({"citation": [x["url"] for x in a["sources"]]} if a.get("sources") else {}),
+         "keywords": ", ".join(a.get("keywords", [])), "articleSection": cname,
+         "about": a.get("keywords", [])[:4], "inLanguage": "en-IN", "wordCount": words,
+         "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".answer", ".takeaways"]},
+         "isPartOf": {"@type": "CollectionPage", "name": f"{cname} — Goldfib Capital Research", "url": hub_url}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": "Research", "item": f"{SITE}/blog/"},
-            {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]},
+            {"@type": "ListItem", "position": 3, "name": cname, "item": hub_url},
+            {"@type": "ListItem", "position": 4, "name": a["title"], "item": url}]},
     ]
     if a.get("faq"):
         schema.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in a["faq"]]})
 
     widgets = '<script src="/assets/widgets.js" defer></script>\n' if "data-widget=" in body else ""
+    extra_meta = (f'<meta property="article:published_time" content="{a["date"]}">\n'
+                  f'<meta property="article:modified_time" content="{a.get("updated", a["date"])}">\n'
+                  f'<meta property="article:section" content="{esc(cname)}">\n')
     page = head(a.get("seo_title", a["title"]), a["description"], url,
-                extra="".join(ld(s) for s in schema) + f'<meta property="article:published_time" content="{a["date"]}">\n' + widgets + SCRIPTS)
+                extra="".join(ld(s) for s in schema) + extra_meta + widgets + SCRIPTS)
+    chart_meta = f'<span>{chart_count} {"chart" if chart_count == 1 else "charts"}</span>' if chart_count else ""
     page += f"""
 <body>
 <div class="progress" id="progress"></div>
 {NAV}
 <main>
 <header class="art-head"><div class="container narrow">
-  <nav class="crumbs" aria-label="breadcrumb"><a href="/">Goldfib</a><span>/</span><a href="/blog/">Research</a><span>/</span><a href="/blog/#{a['cluster']}">{esc(cname)}</a></nav>
-  <div class="meta-row">{level(a)}<span class="tag">{esc(cname)}</span>{'<span class="tag ghost">Pillar guide</span>' if a.get('pillar') else ''}<span>{a['minutes']} min read</span><span>{'Updated ' + human_date(a['updated']) if a.get('updated') else human_date(a['date'])}</span></div>
+  <nav class="crumbs" aria-label="breadcrumb"><a href="/">Goldfib</a><span>/</span><a href="/blog/">Research</a><span>/</span><a href="/blog/topic/{a['cluster']}/">{esc(cname)}</a></nav>
+  <div class="meta-row">{level(a)}<a class="tag" href="/blog/topic/{a['cluster']}/">{esc(cname)}</a>{'<span class="tag ghost">Pillar guide</span>' if a.get('pillar') else ''}<span>{a['minutes']} min read</span>{chart_meta}<span>{'Updated ' + human_date(a['updated']) if a.get('updated') else human_date(a['date'])}</span></div>
   <h1>{esc(a['title'])}</h1>
   <p class="dek">{esc(a.get('dek', a['description']))}</p>
+  <div class="byline"><span>By <a href="/about/"><b>Goldfib Capital Research</b></a></span><span class="sep">·</span><span>Reviewed by <a href="/about/">Parth Khanna</a>, Founder</span><span class="sep">·</span><span>Published <time datetime="{a['date']}">{human_date(a['date'])}</time></span>{'<span class="sep">·</span><span>Updated <time datetime="' + a['updated'] + '">' + human_date(a['updated']) + '</time></span>' if a.get('updated') and a['updated'] != a['date'] else ''}</div>
   <div class="answer"><span class="eyebrow">Short answer</span><p>{esc(a['answer'])}</p></div>
 </div></header>
 <div class="container layout">
   <aside class="toc"><div class="toc-inner"><p class="eyebrow">Contents</p><ol>{toc}</ol>
+  <a class="btn ghost small" href="{CALL}" data-cal-open="toc">Book a 30-min call →</a>
   <a class="btn ghost small" href="{esc(mailto(a.get('cta', {}).get('subject', 'Research enquiry: ' + a['title'])))}">{HI_TEXT} →</a>
   <a class="toc-wt" href="{WT_URL}" data-walkthrough-open><span class="eyebrow">&#9733; 5-step walkthrough</span>{CTA_TEXT} →</a></div></aside>
   <article class="prose">
     {f'<div class="takeaways"><p class="eyebrow">Key takeaways</p><ul>{takeaways}</ul></div>' if takeaways else ''}
     {body}
     {f'<section class="faq" id="faq"><h2>Frequently asked questions</h2>{faq_html}</section>' if faq_html else ''}
-    {f'<section class="sources" id="sources"><h2>Sources</h2><ul>{sources}</ul></section>' if sources else ''}
+    {f'<section class="sources" id="sources"><h2>Sources &amp; references</h2><ul>{sources}</ul></section>' if sources else ''}
     {cta_box(a, end=True)}
-    <section class="related"><h2>Keep reading</h2><div class="rel-grid">{rel_html}</div></section>
+    <section class="related"><h2>Keep reading in {esc(cname)}</h2><p class="rel-hub-link"><a href="/blog/topic/{a['cluster']}/">Browse the complete {esc(cname)} hub →</a></p><div class="rel-grid">{rel_html}</div></section>
   </article>
 </div>
 </main>
@@ -251,15 +313,31 @@ def build_article(a, all_articles):
 def build_index(arts):
     url = f"{SITE}/blog/"
     present = [k for k in CLUSTERS if any(x["cluster"] == k for x in arts)]
+    total_charts = sum(x.get("charts", 0) for x in arts)
+    latest_date = max(x.get("updated", x["date"]) for x in arts)
 
     def card(x, n, cls="card"):
         k = x["cluster"]
         words = " ".join([x["title"], x["description"], x.get("short", ""), CLUSTERS[k][0], " ".join(x.get("keywords", []) or [])])
-        return (f'<a class="{cls}" href="/blog/{x["slug"]}/" data-cluster="{k}" data-level="{x.get("level", "intermediate")}" data-search="{esc(words.lower())}">'
+        lv_rank = ["beginner", "intermediate", "advanced"].index(x.get("level", "intermediate"))
+        ch = x.get("charts", 0)
+        ch_span = f"<span>{ch} charts</span>" if ch else ""
+        return (f'<a class="{cls}" href="/blog/{x["slug"]}/" data-cluster="{k}" data-level="{x.get("level", "intermediate")}" '
+                f'data-lv-rank="{lv_rank}" data-date="{x.get("updated", x["date"])}" data-words="{x.get("words", 0)}" '
+                f'data-title="{esc(x["title"].lower())}" data-pillar="{1 if x.get("pillar") else 0}" data-search="{esc(words.lower())}">'
                 f'<div class="thumb">{thumbs.thumb(x["slug"], f"{cls[0]}{n}")}</div>'
                 f'<div class="card-body"><span class="eyebrow">{esc(CLUSTERS[k][0])}</span><h3>{esc(x["title"])}</h3>'
-                + ('' if cls == "start" else f'<p>{esc(x["description"])}</p><span class="card-meta">{level(x)}<span>{x["minutes"]} min read</span></span>')
+                + ('' if cls == "start" else f'<p>{esc(x["description"])}</p><span class="card-meta">{level(x)}<span>{x["minutes"]} min read</span>{ch_span}</span>')
                 + '</div></a>')
+
+    hub_cards = "".join(
+        f'<a class="hub-card" href="/blog/topic/{k}/">'
+        f'<div class="hub-card-top"><span class="eyebrow">{sum(x["cluster"] == k for x in arts)} guides</span><span class="hub-arrow">→</span></div>'
+        f'<h3>{esc(CLUSTERS[k][0])}</h3><p>{esc(CLUSTERS[k][1])}</p></a>'
+        for k in present
+    )
+
+    jump_links = "".join(f'<a href="#{k}">{esc(CLUSTERS[k][0])} <span>{sum(x["cluster"] == k for x in arts)}</span></a>' for k in present)
 
     sections, n = "", 0
     for k in present:
@@ -269,8 +347,9 @@ def build_index(arts):
         for x in items:
             n += 1
             cards += card(x, n)
-        sections += (f'<section class="cluster" id="{k}"><div class="cluster-head"><h2>{esc(name)}</h2>'
-                     f'<p>{esc(blurb)} <span class="count">{len(items)} articles</span></p></div><div class="card-grid">{cards}</div></section>')
+        sections += (f'<section class="cluster" id="{k}"><div class="cluster-head"><div><h2><a href="/blog/topic/{k}/">{esc(name)}</a></h2>'
+                     f'<p>{esc(blurb)} <span class="count">{len(items)} articles</span></p></div>'
+                     f'<a class="btn ghost small" href="/blog/topic/{k}/">Open hub →</a></div><div class="card-grid">{cards}</div></section>')
 
     by_slug = {a["slug"]: a for a in arts}
     starters = [by_slug[s] for s in ("institutional-grade-equity-research-india", "research-desk-cost-india") if s in by_slug]
@@ -278,10 +357,16 @@ def build_index(arts):
                    f'<div class="card-body"><span class="eyebrow">&#9733; 5-step walkthrough</span><h3>{CTA_TEXT}</h3></div></a>'
                    + "".join(card(x, i, "start") for i, x in enumerate(starters)))
 
-    schema = {"@context": "https://schema.org", "@type": "Blog", "name": "Goldfib Capital Research", "url": url,
-              "description": "Research guides on Indian equities, research automation and family office investing.",
-              "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{SITE}/blog/{a['slug']}/", "datePublished": a["date"]} for a in arts]}
-    page = head("Research · Goldfib Capital", "Guides on institutional-grade equity research in India, research automation, family office investing and the student research model.", url, extra=ld(schema) + SCRIPTS, og_type="website")
+    schema = [
+        {"@context": "https://schema.org", "@type": "Blog", "name": "Goldfib Capital Research", "url": url,
+         "description": f"{len(arts)} research guides on Indian equities, AIF/PMS/SIF funds, sectors, IPOs, research automation and family office investing.",
+         "publisher": {"@type": "Organization", "name": "Goldfib Capital", "url": f"{SITE}/", "sameAs": ORG_SAME_AS},
+         "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{SITE}/blog/{a['slug']}/", "datePublished": a["date"], "articleSection": CLUSTERS[a["cluster"]][0]} for a in arts]},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
+            {"@type": "ListItem", "position": 2, "name": "Research Archive", "item": url}]},
+    ]
+    page = head(f"Research Archive ({len(arts)} Guides) · Goldfib Capital", f"Complete {len(arts)}-guide institutional research archive on Indian equities, PMS/AIF/SIF funds, sectors, IPOs, automation, tax and family offices.", url, extra="".join(ld(s) for s in schema) + SCRIPTS, og_type="website")
     pills = ('<div class="pills" role="toolbar" aria-label="Filter by topic"><button class="pill on" data-filter="all" aria-pressed="true">All topics<span>' + str(len(arts)) + '</span></button>'
              + "".join(f'<button class="pill" data-filter="{k}" aria-pressed="false">{esc(CLUSTERS[k][0])}<span>{sum(x["cluster"] == k for x in arts)}</span></button>' for k in present)
              + f'<a class="pill special" href="{WT_URL}" data-walkthrough-open>&#9733; 5-step walkthrough</a></div>')
@@ -294,25 +379,44 @@ def build_index(arts):
 <header class="lib-head"><div class="container">
   <span class="eyebrow" style="letter-spacing: .2em; font-size: .75rem; margin-bottom: 12px; display: inline-block;">INSTITUTIONAL EQUITY INTELLIGENCE</span>
   <h1>Goldfib <em>Research</em></h1>
-  <p class="dek">Deeply researched guides on institutional-grade equity research in India, research automation, family office investing and the student research model, organised from Beginner to Advanced. Search for a question, or pick a topic and start at the top.</p>
-  <div class="cta-row center">{CTA_BTN}<a class="btn ghost" href="{mailto('Hello from the Goldfib research library')}">{HI_TEXT}</a></div>
-  <label class="search"><span class="sr">Search the guides</span><input type="search" id="lib-q" placeholder="Search {len(arts)} guides: try &ldquo;DCF&rdquo;, &ldquo;promoter pledge&rdquo;, &ldquo;PMS&rdquo; (Press Esc to clear)" autocomplete="off"></label>
+  <p class="dek">{len(arts)} primary-sourced guides on Indian equity research, PMS/AIF/SIF vehicles, sector playbooks, IPO forensics, research automation, tax rules and family office governance — built for instant scanning and deep diligence.</p>
+  <div class="cta-row center">{CTA_BTN}<a class="btn ghost" href="{CALL}" data-cal-open="archive-top">Book a 30-minute call →</a><a class="btn ghost" href="{mailto('Hello from the Goldfib research library')}">{HI_TEXT}</a></div>
+  <div class="archive-stats" role="region" aria-label="Library overview">
+    <div><b>{len(arts)}</b><span>Research guides</span></div>
+    <div><b>{len(present)}</b><span>Topic hubs</span></div>
+    <div><b>{total_charts}+</b><span>Inline SVG charts</span></div>
+    <div><b>{human_date(latest_date)}</b><span>Last updated</span></div>
+  </div>
+  <label class="search"><span class="sr">Search the guides</span><input type="search" id="lib-q" placeholder="Search {len(arts)} guides: try &ldquo;SIF&rdquo;, &ldquo;SME IPO&rdquo;, &ldquo;buyback tax&rdquo;, &ldquo;DCF&rdquo; (Press Esc to clear)" autocomplete="off"></label>
   <p class="start-label">New here? Start with</p>
   <div class="start-grid">{start_cards}</div>
+  <p class="start-label">Browse by topic hub</p>
+  <div class="hub-grid">{hub_cards}</div>
   {pills}
   {levels}
   <div class="view-toolbar">
     <div class="results-badge">Showing <b id="results-count">{len(arts)}</b> of {len(arts)} research guides</div>
-    <div class="view-toggle" role="group" aria-label="Layout view">
-      <button id="view-grid" class="view-btn on" aria-pressed="true">⊞ Cards</button>
-      <button id="view-ledger" class="view-btn" aria-pressed="false">≡ Ledger</button>
+    <div class="toolbar-right">
+      <label class="sort-wrap"><span class="sr">Sort guides</span>
+        <select id="lib-sort" class="sort-select" aria-label="Sort guides">
+          <option value="default">Recommended</option>
+          <option value="newest">Newest first</option>
+          <option value="words">Most in-depth</option>
+          <option value="alpha">A–Z</option>
+        </select>
+      </label>
+      <div class="view-toggle" role="group" aria-label="Layout view">
+        <button id="view-grid" class="view-btn on" aria-pressed="true">⊞ Cards</button>
+        <button id="view-ledger" class="view-btn" aria-pressed="false">≡ Ledger</button>
+      </div>
     </div>
   </div>
 </div></header>
+<nav class="jump-bar" aria-label="Jump to topic"><div class="container jump-inner">{jump_links}</div></nav>
 <div class="container library-container">
   {sections}
   <p class="no-results" hidden>No guide matches that yet. <a href="{mailto('Research question')}">Ask us the question</a> and we may write it next.</p>
-  <aside class="cta cta-end"><span class="eyebrow">Work with Goldfib</span><h3>Need research done, not just read about?</h3><p>We build investment theses, initiation-style equity research and research automation for family offices, at a fraction of the cost of an in-house desk.</p><div class="cta-row">{CTA_BTN}<a class="btn ghost" href="{mailto('Family Office Partnership')}">{HI_TEXT} →</a></div></aside>
+  <aside class="cta cta-end"><span class="eyebrow">Work with Goldfib</span><h3>Need research done, not just read about?</h3><p>We build investment theses, forensic deal memos, initiation-style equity research and research automation for family offices, at a fraction of the cost of an in-house desk.</p><div class="cta-row">{CTA_BTN}<a class="btn ghost" href="{CALL}" data-cal-open="archive-end">Book a 30-minute call →</a><a class="cta-mail" href="{mailto('Family Office Partnership')}">or send an enquiry</a><span class="cta-note">A real person replies within one working day. No sales sequence.</span></div></aside>
 </div>
 </main>
 {FOOT}
@@ -320,6 +424,86 @@ def build_index(arts):
 </html>
 """
     (ROOT / "blog" / "index.html").write_text(page)
+
+
+def build_topic_hubs(arts):
+    """Build dedicated SEO/AEO topic hub pages at /blog/topic/<cluster>/index.html."""
+    present = [k for k in CLUSTERS if any(x["cluster"] == k for x in arts)]
+    for k in present:
+        name, blurb = CLUSTERS[k]
+        url = f"{SITE}/blog/topic/{k}/"
+        items = sorted(
+            [x for x in arts if x["cluster"] == k],
+            key=lambda x: (not x.get("pillar"), ["beginner", "intermediate", "advanced"].index(x.get("level", "intermediate")), x["title"]),
+        )
+        total_charts = sum(x.get("charts", 0) for x in items)
+        by_level = {lv: [x for x in items if x.get("level", "intermediate") == lv] for lv in ("beginner", "intermediate", "advanced")}
+        cards = ""
+        for i, x in enumerate(items, 1):
+            ch = x.get("charts", 0)
+            ch_span = f"<span>{ch} charts</span>" if ch else ""
+            cards += (
+                f'<a class="card" href="/blog/{x["slug"]}/" data-cluster="{k}" data-level="{x.get("level", "intermediate")}">'
+                f'<div class="thumb">{thumbs.thumb(x["slug"], f"hub_{k}_{i}")}</div>'
+                f'<div class="card-body"><span class="eyebrow">{"Pillar guide" if x.get("pillar") else esc(LEVELS[x.get("level", "intermediate")])}</span>'
+                f'<h3>{esc(x["title"])}</h3><p>{esc(x["description"])}</p>'
+                f'<span class="card-meta">{level(x)}<span>{x["minutes"]} min read</span>{ch_span}</span></div></a>'
+            )
+        faqs = CLUSTER_FAQS.get(k, [])
+        faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in faqs)
+        siblings = "".join(
+            f'<a class="hub-pill{" on" if sk == k else ""}" href="/blog/topic/{sk}/">{esc(CLUSTERS[sk][0])} <span>{sum(x["cluster"] == sk for x in arts)}</span></a>'
+            for sk in present
+        )
+        schema = [
+            {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{name} — Goldfib Capital Research",
+             "description": blurb, "url": url, "inLanguage": "en-IN",
+             "isPartOf": {"@type": "Blog", "name": "Goldfib Capital Research", "url": f"{SITE}/blog/"},
+             "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+                 {"@type": "ListItem", "position": i, "url": f"{SITE}/blog/{x['slug']}/", "name": x["title"]}
+                 for i, x in enumerate(items, 1)]}},
+            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
+                {"@type": "ListItem", "position": 2, "name": "Research", "item": f"{SITE}/blog/"},
+                {"@type": "ListItem", "position": 3, "name": name, "item": url}]},
+        ]
+        if faqs:
+            schema.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in faqs]})
+
+        page = head(f"{name} ({len(items)} Guides) · Goldfib Capital", f"{blurb} Browse all {len(items)} institutional guides and charts.", url,
+                    extra="".join(ld(s) for s in schema) + SCRIPTS, og_type="website")
+        page += f"""
+<body class="library hub-page">
+{NAV}
+<main>
+<header class="lib-head hub-head"><div class="container">
+  <nav class="crumbs" aria-label="breadcrumb" style="justify-content:center;margin-bottom:14px;"><a href="/">Goldfib</a><span>/</span><a href="/blog/">Research</a><span>/</span><span>{esc(name)}</span></nav>
+  <h1>{esc(name)}</h1>
+  <p class="dek">{esc(blurb)}</p>
+  <div class="archive-stats" role="region" aria-label="Topic overview">
+    <div><b>{len(items)}</b><span>Guides in hub</span></div>
+    <div><b>{len(by_level["beginner"])}</b><span>Beginner</span></div>
+    <div><b>{len(by_level["intermediate"])}</b><span>Intermediate</span></div>
+    <div><b>{len(by_level["advanced"])}</b><span>Advanced</span></div>
+    <div><b>{total_charts}</b><span>SVG charts</span></div>
+  </div>
+  <div class="cta-row center">{CTA_BTN}<a class="btn ghost" href="{CALL}" data-cal-open="hub-{k}">Book a 30-minute call →</a></div>
+</div></header>
+<nav class="hub-nav-strip" aria-label="All topic hubs"><div class="container jump-inner">{siblings}</div></nav>
+<div class="container library-container">
+  <div class="card-grid">{cards}</div>
+  {f'<section class="faq hub-faq" id="faq"><h2>Frequently asked questions: {esc(name)}</h2>{faq_html}</section>' if faq_html else ''}
+  <aside class="cta cta-end"><span class="eyebrow">Work with Goldfib</span><h3>Need {esc(name.lower())} built for your desk?</h3><p>Goldfib delivers institutional research memos, forensic audits and automated pipelines for family offices and boutique investment teams.</p><div class="cta-row">{CTA_BTN}<a class="btn ghost" href="{CALL}" data-cal-open="hub-end-{k}">Book a 30-minute call →</a><a class="cta-mail" href="{mailto(f'Enquiry: {name}')}">or send an enquiry</a><span class="cta-note">A real person replies within one working day. No sales sequence.</span></div></aside>
+</div>
+</main>
+{FOOT}
+</body>
+</html>
+"""
+        out = ROOT / "blog" / "topic" / k / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page)
 
 
 def build_walkthrough():
@@ -422,7 +606,9 @@ def build_contact():
 
 def build_feeds(arts):
     today = dt.date.today().isoformat()
+    present = [k for k in CLUSTERS if any(x["cluster"] == k for x in arts)]
     static = [("/", today), ("/about/", None), ("/contact/", None), ("/blog/", today), (WT_URL, today)]
+    static += [(f"/blog/topic/{k}/", today) for k in present]
     urls = "".join(f"<url><loc>{SITE}{p}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for p, d in static)
     urls += "".join(f"<url><loc>{SITE}/blog/{a['slug']}/</loc><lastmod>{a.get('updated', a['date'])}</lastmod></url>\n" for a in arts)
     (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
@@ -431,20 +617,51 @@ def build_feeds(arts):
     items = "".join(f"<item><title>{esc(a['title'])}</title><link>{SITE}/blog/{a['slug']}/</link><guid>{SITE}/blog/{a['slug']}/</guid>"
                     f"<pubDate>{rfc(a['date'])}</pubDate><description>{esc(a['description'])}</description></item>\n" for a in arts)
     (ROOT / "feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Goldfib Capital Research</title>'
-                                   f'<link>{SITE}/blog/</link><description>Institutional-grade research on Indian markets, automation and family office investing.</description><language>en-in</language>\n{items}</channel></rss>\n')
+                                   f'<link>{SITE}/blog/</link><description>Institutional-grade research on Indian markets, PMS/AIF/SIF funds, sectors, IPOs, automation and family office investing.</description><language>en-in</language>\n{items}</channel></rss>\n')
 
-    lines = ["# Goldfib Capital", "",
-             "> Goldfib Capital is a student-led research desk that delivers investment theses, institutional-grade equity research on Indian markets, "
-             "and research automation to family offices at a fraction of the cost of an in-house team. Contact: " + EMAIL, ""]
-    for k, (name, blurb) in CLUSTERS.items():
-        if not any(a["cluster"] == k for a in arts):
-            continue
+    lines = [
+        "# Goldfib Capital", "",
+        "> Goldfib Capital is a research desk and automation practice serving Indian and UAE family offices, CIOs and boutique investment teams with investment theses, forensic equity research and workflow automation. Founder: Parth Khanna (Head of Product & Research, Proflex Finance; CFA Level III candidate). Not SEBI-registered as an RIA, RA or portfolio manager; all content is educational and informational. Contact: " + EMAIL,
+        "",
+        "## Topic Hubs", "",
+    ]
+    for k in present:
+        name, blurb = CLUSTERS[k]
+        lines.append(f"- [{name}]({SITE}/blog/topic/{k}/) ({sum(a['cluster'] == k for a in arts)} guides): {blurb}")
+    lines.append("")
+
+    full = list(lines)
+    full += ["## Complete Article Summaries, Takeaways & Sources", ""]
+
+    for k in present:
+        name, _ = CLUSTERS[k]
+        c_arts = [a for a in arts if a["cluster"] == k]
         lines += [f"## {name}", ""]
-        lines += [f"- [{a['title']}]({SITE}/blog/{a['slug']}/): {a['answer']}" for a in arts if a["cluster"] == k]
+        lines += [f"- [{a['title']}]({SITE}/blog/{a['slug']}/): {a['answer']}" for a in c_arts]
         lines.append("")
-    lines += ["## Interactive", "", f"- [5-step research desk walkthrough]({SITE}{WT_URL}): Price an in-house equity research desk for an Indian coverage list and compare cost per report with an automated workflow.", ""]
-    lines += ["## Company", "", f"- [Home]({SITE}/): Offering, process and founder", ""]
-    (ROOT / "llms.txt").write_text("\n".join(lines))
+
+        full += [f"### {name}", ""]
+        for a in c_arts:
+            full.append(f"#### [{a['title']}]({SITE}/blog/{a['slug']}/)")
+            full.append(f"Summary: {a['answer']}")
+            if a.get("takeaways"):
+                full.append("Key takeaways: " + " | ".join(a["takeaways"]))
+            if a.get("sources"):
+                full.append("Sources: " + ", ".join(s["url"] for s in a["sources"]))
+            full.append("")
+
+    tail = [
+        "## Interactive", "",
+        f"- [5-step research desk walkthrough]({SITE}{WT_URL}): Price an in-house equity research desk for an Indian coverage list and compare cost per report with an automated workflow.", "",
+        "## Company & Contact", "",
+        f"- [Home]({SITE}/): Offering, process and founder",
+        f"- [About]({SITE}/about/): Founder background and institutional focus",
+        f"- [Contact]({SITE}/contact/): Book a 30-minute scoping call or email {EMAIL}",
+        f"- [Full LLM index]({SITE}/llms-full.txt): Extended catalog with key takeaways and primary source URLs",
+        "",
+    ]
+    (ROOT / "llms.txt").write_text("\n".join(lines + tail))
+    (ROOT / "llms-full.txt").write_text("\n".join(full + tail))
 
 
 def build_home(arts):
@@ -466,7 +683,9 @@ def main():
         arts = [a for a in arts if a["date"] <= dt.date.today().isoformat()]
     slugs = [a["slug"] for a in arts]
     assert len(slugs) == len(set(slugs)), "duplicate slug"
+    valid_slugs = set(slugs) | {"walkthrough"}
     arts.sort(key=lambda a: (a["date"], a.get("order", 99)), reverse=True)
+    broken = []
     for a in arts:
         w = build_article(a, arts)
         t = a.get("seo_title", a["title"])
@@ -474,13 +693,21 @@ def main():
         if len(t) > 62: warn.append(f"title {len(t)}c")
         if not 110 <= len(a["description"]) <= 160: warn.append(f"desc {len(a['description'])}c")
         if not 30 <= len(a["answer"].split()) <= 70: warn.append(f"answer {len(a['answer'].split())}w")
-        print(f"  {a['slug']:<48} {w:>5} words {a['minutes']:>2} min  {' '.join(warn)}")
+        for m in re.findall(r"/blog/([a-z0-9-]+)/", a["body"]):
+            if m != "topic" and m not in valid_slugs:
+                broken.append((a["slug"], m))
+        print(f"  {a['slug']:<52} {w:>5}w {a['minutes']:>2}m {a.get('charts', 0)}v  {' '.join(warn)}")
     build_index(arts)
+    build_topic_hubs(arts)
     build_walkthrough()
     build_contact()
     build_feeds(arts)
     build_home(arts)
-    print(f"built {len(arts)} articles")
+    print(f"built {len(arts)} articles, {len({a['cluster'] for a in arts})} topic hubs, {sum(a.get('charts', 0) for a in arts)} inline SVG charts")
+    if broken:
+        print(f"WARNING: {len(broken)} broken internal links:")
+        for src, dst in broken[:20]:
+            print(f"  {src} -> /blog/{dst}/")
 
 
 if __name__ == "__main__":

@@ -124,7 +124,7 @@ def funnel(labels):
             w = 230 - i * 52
             x = (W - w) / 2
             s += f'<rect x="{x:.0f}" y="{18 + i * 28}" width="{w}" height="20" rx="3" fill="{GOLD}" opacity="{.3 + i * .22:.2f}"/>'
-            s += _t(W / 2, 31 + i * 28, lab, "#0c1220" if i >= 2 else "#e8e4dc", "middle", 8)
+            s += _t(W / 2, 31 + i * 28, lab, TEXT, "middle", 8, 600)
         return s
     return f
 
@@ -619,7 +619,7 @@ def _fallback_thumb(slug, uid):
     elif archetype == 1:
         return line("wave", ("ANALYSIS", "SIGNAL", "EXECUTION"))(uid)
     elif archetype == 2:
-        return donut(clean_label, frac=0.55 + ((h % 30) / 100))
+        return donut(clean_label, frac=0.55 + ((h % 30) / 100), sub_labels=("CORE", "ACTIVE", "CASH"))(uid)
     elif archetype == 3:
         return pipeline(("STAGE 1", "MODEL", "AUDIT", "OUTPUT"))(uid)
     elif archetype == 4:
