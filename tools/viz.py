@@ -421,7 +421,11 @@ def waterfall(spec):
     steps = spec["steps"]  # [label, delta] ; label starting with '=' is a total bar
     W, H, L, B, T = 720, 340, 56, 58, 26
     run, bars_, lo, hi = 0, [], 0, 0
-    for label, v in steps:
+    for step in steps:
+        if isinstance(step, dict):
+            label, v = step["label"], step["value"]
+        else:
+            label, v = step
         if label.startswith("="):
             bars_.append((label[1:], 0, run, True))
         else:

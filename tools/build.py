@@ -39,18 +39,24 @@ CLUSTERS = {
                       "How Indian family offices organise research, governance, trusts, succession, offshore structures and direct deals."),
     "funds-aif": ("PMS, AIF, SIF & REITs",
                   "Institutional due diligence on SEBI-regulated pooled vehicles: AIFs, Specialized Investment Funds, PMS, LVFs, REITs and InvITs."),
+    "deal-playbooks": ("Private Equity, M&A & Credit",
+                       "Term sheets, cap tables, shareholder agreements, QoE diligence, distressed debt, venture debt and buyout execution in India."),
     "research": ("Institutional Research, Decoded",
                  "How buy-side-quality equity research and forensic accounting on Indian companies are actually built: standards, ratios, Ind AS and valuation."),
     "sectors": ("India Sector Playbooks",
-                "Unit economics, KPIs, valuation multiples and forensic red flags for 15 major Indian listed sectors."),
+                "Unit economics, KPIs, valuation multiples and forensic red flags across major Indian listed sectors."),
     "ipo": ("IPO & Pre-IPO Intelligence",
             "Forensic DRHP analysis, SEBI mainboard and SME listing rules, equity capital markets mechanics and teardowns of Indian listings."),
+    "options-fno": ("Derivatives, Options & Quant",
+                    "Options pricing, Greeks, volatility structures, margin optimization, systematic backtests and SEBI retail algo rules for India."),
     "automation": ("Research Automation",
                    "Where software, XBRL parsers, RAG pipelines and AI take the grunt work out of research, and where analyst judgement still has to do the job."),
     "investor-tax": ("Investor Tax & Accounts",
-                     "Capital gains under the Income-tax Act, 2025, buybacks, ESOPs, trusts, NRIs, AIS and demat mechanics for Indian investors."),
+                     "Capital gains under the Income-tax Act, 2025, buybacks, ESOPs, trusts, NRIs, DTAA, AIS and demat mechanics for Indian investors."),
     "markets": ("Markets & Macro, Explained",
-                "RBI policy, GDP, inflation, fixed income, index flows, derivatives microstructure and rupee hedging with Indian data."),
+                "RBI policy, GDP, inflation, fixed income, credit cycles, index flows and rupee dynamics with Indian data."),
+    "macro-global": ("Global Markets & Cross-Border",
+                     "US equities, UCITS ETFs, global central banks, commodities, sovereign flows, UAE/Singapore hubs and cross-border portfolio risk."),
     "talent": ("The Student Research Model",
                "Why student-led desks work, how quality is controlled, training curricula and the skills that make an analyst useful on day one."),
 }
@@ -91,6 +97,18 @@ CLUSTER_FAQS = {
     "talent": [
         ("How can a student-led equity research desk maintain institutional quality?", "Use standardized memo templates, mandatory primary-source citations, peer fact-checking, automated model audit linters, and senior reviewer sign-off before any output reaches an investment committee."),
         ("What skills make an Indian equity analyst productive on day one?", "Fluency in reading Indian Annual Reports and DRHPs (Ind AS), building clean three-statement models, pulling NSE/BSE disclosures accurately, writing direct plain-English memos, and basic Python/SQL for filing automation."),
+    ],
+    "options-fno": [
+        ("What changed under SEBI's retail algo trading framework in April 2026?", "Enforced from 1 April 2026, automated API orders require static IPv4 whitelisting, daily 2FA login, and Market Price Protection. Strategies firing above 10 orders per second require formal exchange registration and a unique Algo ID."),
+        ("What are the current STT rates on Indian equity futures and options?", "Effective 1 April 2026, STT on equity futures sales is 0.05%, options sales are 0.15% of premium, and exercised in-the-money options carry 0.15% on intrinsic value."),
+    ],
+    "macro-global": [
+        ("Why do Indian investors use Irish-domiciled UCITS ETFs for US stocks?", "Non-resident aliens face US estate tax exposure up to 40% on US-situs assets above $60,000, with no US-India estate tax treaty. Irish-domiciled UCITS ETFs wrap US equities in a non-US corporate issuer, avoiding US-situs estate tax exposure."),
+        ("What is the status of Indian government bonds in global bond indices?", "India reached its 10% weight cap in J.P. Morgan's GBI-EM Global Diversified index by March 2025 and joined Bloomberg's EM Local Currency Government index at 10% weight from January 2025. Consultations for the broader Bloomberg Global Aggregate index continue."),
+    ],
+    "deal-playbooks": [
+        ("What documents matter most in an Indian private equity or VC deal?", "Review the binding or non-binding Term Sheet, Shareholders' Agreement (SHA), Share Subscription Agreement (SSA), disclosure letter, cap table (fully diluted), and Quality of Earnings (QoE) financial diligence report before signing."),
+        ("What is a Quality of Earnings (QoE) adjustment?", "QoE analysis normalizes reported EBITDA for non-recurring income, promoter personal expenses, aggressive revenue recognition, unbooked liabilities, and working-capital timing to establish sustainable cash earnings for deal pricing."),
     ],
 }
 
@@ -387,7 +405,7 @@ def build_index(arts):
     <div><b>{total_charts}+</b><span>Inline SVG charts</span></div>
     <div><b>{human_date(latest_date)}</b><span>Last updated</span></div>
   </div>
-  <label class="search"><span class="sr">Search the guides</span><input type="search" id="lib-q" placeholder="Search {len(arts)} guides: try &ldquo;SIF&rdquo;, &ldquo;SME IPO&rdquo;, &ldquo;buyback tax&rdquo;, &ldquo;DCF&rdquo; (Press Esc to clear)" autocomplete="off"></label>
+  <label class="search"><span class="sr">Search the guides</span><input type="search" id="lib-q" placeholder="Search {len(arts)} guides: &ldquo;SIF&rdquo;, &ldquo;SME IPO&rdquo;, &ldquo;DCF&rdquo;, &ldquo;options&rdquo;" autocomplete="off"></label>
   <p class="start-label">New here? Start with</p>
   <div class="start-grid">{start_cards}</div>
   <p class="start-label">Browse by topic hub</p>

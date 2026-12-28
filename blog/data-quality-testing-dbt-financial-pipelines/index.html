@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Quality Testing with dbt for Financial Pipelines</title>
+<meta name="description" content="Implement automated dbt schema tests, corporate-action checks, and anomaly gates to protect Indian equity research and quant pipelines.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://goldfibcapital.in/blog/data-quality-testing-dbt-financial-pipelines/">
+<meta property="og:title" content="Data Quality Testing with dbt for Financial Pipelines">
+<meta property="og:description" content="Implement automated dbt schema tests, corporate-action checks, and anomaly gates to protect Indian equity research and quant pipelines.">
+<meta property="og:url" content="https://goldfibcapital.in/blog/data-quality-testing-dbt-financial-pipelines/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Goldfib Capital">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://goldfibcapital.in/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Goldfib Capital Research" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,400;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/article.css?v=hs4">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x1wdvvovcj");
+</script>
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247824830.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Data Quality Testing with dbt for Financial Pipelines and Quant Research", "description": "Implement automated dbt schema tests, corporate-action checks, and anomaly gates to protect Indian equity research and quant pipelines.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Goldfib Capital Research", "url": "https://goldfibcapital.in/about/", "founder": {"@type": "Person", "name": "Parth Khanna", "jobTitle": "Founder", "url": "https://goldfibcapital.in/about/", "description": "Founder of Goldfib Capital; Head of Product & Research at Proflex Finance; CFA Level III candidate.", "knowsAbout": ["Indian equity research", "Family office governance", "DRHP forensic analysis", "Financial automation", "SEBI regulations"], "sameAs": ["https://www.linkedin.com/in/parthkhanna1/", "https://parthkhannax.github.io/"]}}, "editor": {"@type": "Person", "name": "Parth Khanna", "jobTitle": "Founder", "url": "https://goldfibcapital.in/about/", "description": "Founder of Goldfib Capital; Head of Product & Research at Proflex Finance; CFA Level III candidate.", "knowsAbout": ["Indian equity research", "Family office governance", "DRHP forensic analysis", "Financial automation", "SEBI regulations"], "sameAs": ["https://www.linkedin.com/in/parthkhanna1/", "https://parthkhannax.github.io/"]}, "publisher": {"@type": "Organization", "name": "Goldfib Capital", "url": "https://goldfibcapital.in/", "sameAs": ["https://www.linkedin.com/in/parthkhanna1/", "https://parthkhannax.github.io/"], "logo": {"@type": "ImageObject", "url": "https://goldfibcapital.in/assets/logo.svg"}}, "mainEntityOfPage": "https://goldfibcapital.in/blog/data-quality-testing-dbt-financial-pipelines/", "image": "https://goldfibcapital.in/assets/img/og.png", "citation": ["https://docs.getdbt.com", "https://www.nseindia.com", "https://docs.python.org"], "keywords": "dbt data quality testing finance, financial data pipeline testing python, dbt schema tests market data, corporate action data validation dbt, quant data warehouse testing india, automated research pipeline governance", "articleSection": "Research Automation", "about": ["dbt data quality testing finance", "financial data pipeline testing python", "dbt schema tests market data", "corporate action data validation dbt"], "inLanguage": "en-IN", "wordCount": 1001, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".answer", ".takeaways"]}, "isPartOf": {"@type": "CollectionPage", "name": "Research Automation — Goldfib Capital Research", "url": "https://goldfibcapital.in/blog/topic/automation/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://goldfibcapital.in/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://goldfibcapital.in/blog/"}, {"@type": "ListItem", "position": 3, "name": "Research Automation", "item": "https://goldfibcapital.in/blog/topic/automation/"}, {"@type": "ListItem", "position": 4, "name": "Data Quality Testing with dbt for Financial Pipelines and Quant Research", "item": "https://goldfibcapital.in/blog/data-quality-testing-dbt-financial-pipelines/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why isn't Python unit testing enough for financial data pipelines?", "acceptedAnswer": {"@type": "Answer", "text": "Python unit tests validate code logic on small synthetic fixtures, not live production datasets. Financial data breaks in production because vendors change column units, duplicate records after holiday corrections, or restate historical financials retroactively. dbt tests run directly against real warehouse tables after every ingestion load."}}, {"@type": "Question", "name": "What custom dbt tests matter most for Indian equity market data?", "acceptedAnswer": {"@type": "Answer", "text": "Essential custom tests enforce OHLC invariants (`high >= open`, `high >= close`, `low <= open`, `low <= close`), non-negative trading volume, balance-sheet identity checks (`assets = liabilities + equity` within rounding tolerance), and unannounced overnight price-jump alerts exceeding 25% without a matching corporate action row."}}, {"@type": "Question", "name": "Should a failing dbt warning always stop downstream jobs?", "acceptedAnswer": {"@type": "Answer", "text": "Use severity tiers deliberately. Set `severity: error` for structural failures like duplicate `(symbol, trade_date)` primary keys or broken balance-sheet identities so downstream models halt immediately. Use `severity: warn` for soft statistical anomalies—such as unusually thin volume or wide spread spikes—that require analyst inspection rather than blocking the entire morning pipeline."}}]}</script>
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta property="article:section" content="Research Automation">
+<script src="/assets/cal.js?v=2" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
+<script src="/assets/leads.js?v=1" defer></script>
+<script src="/assets/mail.js?v=hs3" defer></script>
+<script src="/assets/walkthrough.js?v=hs3" defer></script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="nav"><div class="accent-bar"></div><div class="nav-inner"><a class="brand" href="/"><img src="/assets/logo-light.svg" alt="" width="30" height="30">Goldfib <span>Capital</span></a><ul class="nav-links"><li><a href="/#what">What we do</a></li><li><a href="/#process">Process</a></li><li><a href="/blog/">Research</a></li></ul><a class="btn nav-cta" href="/blog/walkthrough/" data-walkthrough-open><span class="long">Get your personalised research report</span><span class="short">Get your free report</span> →</a><button class="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button></div></header>
+<main>
+<header class="art-head"><div class="container narrow">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="/">Goldfib</a><span>/</span><a href="/blog/">Research</a><span>/</span><a href="/blog/topic/automation/">Research Automation</a></nav>
+  <div class="meta-row"><span class="level level-advanced">Advanced</span><a class="tag" href="/blog/topic/automation/">Research Automation</a><span>5 min read</span><span>2 charts</span><span>23 Dec 2026</span></div>
+  <h1>Data Quality Testing with dbt for Financial Pipelines and Quant Research</h1>
+  <p class="dek">Implement automated dbt schema tests, corporate-action checks, and anomaly gates to protect Indian equity research and quant pipelines.</p>
+  <div class="byline"><span>By <a href="/about/"><b>Goldfib Capital Research</b></a></span><span class="sep">·</span><span>Reviewed by <a href="/about/">Parth Khanna</a>, Founder</span><span class="sep">·</span><span>Published <time datetime="2026-12-23">23 Dec 2026</time></span></div>
+  <div class="answer"><span class="eyebrow">Short answer</span><p>Data quality testing with dbt protects financial research and quant pipelines by embedding automated SQL assertions—uniqueness, non-null keys, referential integrity, freshness SLAs, and custom price-jump rules—directly into warehouse transformations. Failing tests halt downstream valuation, risk, and backtesting jobs automatically before corrupted corporate actions or missing ticks pollute investment decisions.</p></div>
+</div></header>
+<div class="container layout">
+  <aside class="toc"><div class="toc-inner"><p class="eyebrow">Contents</p><ol><li><a href="#why-silent-data-defects-hurt-more-than-pipeline-crashes"><span>01</span>Why Silent Data Defects Hurt More Than Pipeline Crashes</a></li><li><a href="#layering-dbt-schema-tests-and-freshness-slas"><span>02</span>Layering dbt Schema Tests and Freshness SLAs</a></li><li><a href="#writing-singular-sql-tests-for-financial-invariants"><span>03</span>Writing Singular SQL Tests for Financial Invariants</a></li><li><a href="#deploying-circuit-breaker-orchestration-in-production"><span>04</span>Deploying Circuit-Breaker Orchestration in Production</a></li><li><a href="#designing-ownership-alerting-and-test-runtime-budgets"><span>05</span>Designing Ownership, Alerting, and Test Runtime Budgets</a></li></ol>
+  <a class="btn ghost small" href="https://cal.com/parth-khanna-1/30min" data-cal-open="toc">Book a 30-min call →</a>
+  <a class="btn ghost small" href="mailto:partners@goldfibcapital.in?subject=Financial%20data%20quality%20%26%20dbt%20enquiry">Say hi to Goldfib Capital →</a>
+  <a class="toc-wt" href="/blog/walkthrough/" data-walkthrough-open><span class="eyebrow">&#9733; 5-step walkthrough</span>Get your personalised research report →</a></div></aside>
+  <article class="prose">
+    <div class="takeaways"><p class="eyebrow">Key takeaways</p><ul><li>Silent data bugs—duplicate bhavcopy rows, missed stock splits, or stale FX rates—corrupt downstream backtests and DCFs far more severely than loud pipeline crashes.</li><li>dbt pairs built-in schema tests (`unique`, `not_null`, `relationships`) with singular SQL assertions tailored to OHLC price invariants and financial statement balance checks.</li><li>Source freshness checks catch delayed exchange or vendor deliveries before morning research flashes publish outdated numbers.</li><li>Circuit-breaker DAG orchestration ensures downstream risk reports and trading signals never run on failed intermediate staging tables.</li></ul></div>
+    <p>A backtest showing an extraordinary Sharpe ratio or a valuation model flashing a 60% discount often traces back to a mundane data defect: a missed stock split, a duplicated bhavcopy row, or a balance sheet ingested in lakhs instead of crores. Unlike syntax errors that crash loudly, data defects silently poison downstream models. Implementing automated data quality testing with <strong>dbt (data build tool)</strong> turns fragile research pipelines into self-policing production systems.</p>
+<h2 id="why-silent-data-defects-hurt-more-than-pipeline-crashes">Why Silent Data Defects Hurt More Than Pipeline Crashes</h2>
+<p>When an API request times out, engineers notice instantly and rerun the job. When a vendor quietly delivers unadjusted split prices or drops a mid-cap constituent from an index file, every downstream script succeeds with exit code zero—yet publishes false conclusions to portfolio managers.</p>
+<p>Data quality failures compound across linked analytical layers: a stale 10-year G-Sec yield alters every WACC cell in an <a href="/blog/automated-dcf-sensitivity-matrix-generator/">automated DCF sensitivity matrix</a>, while an unadjusted bonus issue fabricates an artificial 50% drawdown inside a <a href="/blog/python-portfolio-var-cvar-factor-attribution/">Python portfolio VaR and CVaR engine</a>. Embedding declarative checks inside dbt stops defective rows at the warehouse boundary before they reach analysts.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Defect Category</th>
+<th style="text-align: left;">Example in Indian Markets</th>
+<th style="text-align: left;">dbt Detection Mechanism</th>
+<th style="text-align: left;">Severity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Duplicate key</td>
+<td style="text-align: left;">Double-loaded NSE bhavcopy file</td>
+<td style="text-align: left;">Composite <code>unique</code> test on <code>(isin, trade_date)</code></td>
+<td style="text-align: left;">Error</td>
+</tr>
+<tr>
+<td style="text-align: left;">Scale mismatch</td>
+<td style="text-align: left;">Financials filed in ₹ Lakhs vs ₹ Cr</td>
+<td style="text-align: left;">Singular threshold test vs trailing revenue</td>
+<td style="text-align: left;">Error</td>
+</tr>
+<tr>
+<td style="text-align: left;">OHLC violation</td>
+<td style="text-align: left;">Corrupted intraday tick (<code>low &gt; high</code>)</td>
+<td style="text-align: left;">Custom SQL invariant assertion</td>
+<td style="text-align: left;">Error</td>
+</tr>
+<tr>
+<td style="text-align: left;">Unexplained gap</td>
+<td style="text-align: left;">50% overnight drop without split flag</td>
+<td style="text-align: left;">Join against corporate-action calendar</td>
+<td style="text-align: left;">Warn</td>
+</tr>
+<tr>
+<td style="text-align: left;">Stale feed</td>
+<td style="text-align: left;">Vendor misses 6 PM settlement SLA</td>
+<td style="text-align: left;"><code>freshness</code> check (<code>warn_after</code> / <code>error_after</code>)</td>
+<td style="text-align: left;">Error</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="layering-dbt-schema-tests-and-freshness-slas">Layering dbt Schema Tests and Freshness SLAs</h2>
+<p>dbt organizes transformations into staging, intermediate, and mart models, letting you attach declarative YAML tests directly alongside each table definition. Source freshness checks verify vendor timestamps before any heavy SQL transformations execute, ensuring morning research workflows never build reports on yesterday&rsquo;s prices.</p>
+<pre><code>version: 2
+
+sources:
+  - name: nse_raw
+    freshness:
+      warn_after: {count: 18, period: hour}
+      error_after: {count: 26, period: hour}
+    loaded_at_field: ingested_at
+    tables:
+      - name: bhavcopy_daily
+        columns:
+          - name: isin
+            tests: [not_null]
+          - name: trade_date
+            tests: [not_null]
+          - name: close_price
+            tests: [not_null]
+
+models:
+  - name: fct_equity_prices_adj
+    tests:
+      - unique_combination:
+          columns: [isin, trade_date]
+    columns:
+      - name: adj_close
+        tests:
+          - not_null
+          - accepted_range:
+              min_value: 0.01
+</code></pre>
+<p>Keep schema tests concise and focused on contract guarantees: primary-key uniqueness, non-null identifiers, valid enumerations (such as exchange codes <code>NSE</code> or <code>BSE</code>), and referential integrity linking every ticker back to an active security master table.</p>
+<figure class="viz"><div class="viz-title">Illustrative weekly data defects caught by dbt layer before reaching production</div><div class="viz-scroll"><svg viewBox="0 0 720 226" role="img" aria-label="Illustrative weekly data defects caught by dbt layer before reaching production" style="min-width:520px"><title>Illustrative weekly data defects caught by dbt layer before reaching production</title><rect x="170" y="6" width="11" height="11" rx="2" fill="#1a2f4a"/><text x="186.0" y="16.0" font-size="12" fill="#4a5568" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">Schema &amp; Key Errors</text><rect x="329.2" y="6" width="11" height="11" rx="2" fill="#c9a961"/><text x="345.2" y="16.0" font-size="12" fill="#4a5568" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">OHLC / Scale Checks</text><rect x="488.4" y="6" width="11" height="11" rx="2" fill="#3b6b8a"/><text x="504.4" y="16.0" font-size="12" fill="#4a5568" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">Freshness SLAs</text><rect x="613.6" y="6" width="11" height="11" rx="2" fill="#16a34a"/><text x="629.6" y="16.0" font-size="12" fill="#4a5568" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">Action Gaps</text><text x="158.0" y="56.0" font-size="13" fill="#141c25" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">Equity Prices</text><rect x="170.0" y="40" width="189.4" height="30" fill="#1a2f4a"/><text x="265.5" y="60.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">14</text><rect x="360.9" y="40" width="121.2" height="30" fill="#c9a961"/><text x="422.3" y="60.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">9</text><rect x="483.6" y="40" width="53.0" height="30" fill="#3b6b8a"/><text x="510.9" y="60.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">4</text><rect x="538.2" y="40" width="80.3" height="30" fill="#16a34a"/><text x="579.1" y="60.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">6</text><text x="628.0" y="60.0" font-size="13" fill="#141c25" text-anchor="start" font-weight="700" font-family="JetBrains Mono, ui-monospace, monospace">33</text><text x="158.0" y="102.0" font-size="13" fill="#141c25" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">XBRL Financials</text><rect x="170.0" y="86" width="107.6" height="30" fill="#1a2f4a"/><text x="224.5" y="106.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">8</text><rect x="279.1" y="86" width="162.1" height="30" fill="#c9a961"/><text x="360.9" y="106.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">12</text><rect x="442.7" y="86" width="25.8" height="30" fill="#3b6b8a"/><rect x="470.0" y="86" width="39.4" height="30" fill="#16a34a"/><text x="518.9" y="106.0" font-size="13" fill="#141c25" text-anchor="start" font-weight="700" font-family="JetBrains Mono, ui-monospace, monospace">25</text><text x="158.0" y="148.0" font-size="13" fill="#141c25" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">Options Chain</text><rect x="170.0" y="132" width="148.5" height="30" fill="#1a2f4a"/><text x="245.0" y="152.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">11</text><rect x="320.0" y="132" width="94.0" height="30" fill="#c9a961"/><text x="367.7" y="152.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">7</text><rect x="415.5" y="132" width="80.3" height="30" fill="#3b6b8a"/><text x="456.4" y="152.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">6</text><rect x="497.3" y="132" width="12.1" height="30" fill="#16a34a"/><text x="518.9" y="152.0" font-size="13" fill="#141c25" text-anchor="start" font-weight="700" font-family="JetBrains Mono, ui-monospace, monospace">25</text><text x="158.0" y="194.0" font-size="13" fill="#141c25" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">Index Constituents</text><rect x="170.0" y="178" width="66.7" height="30" fill="#1a2f4a"/><text x="204.1" y="198.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">5</text><rect x="238.2" y="178" width="39.4" height="30" fill="#c9a961"/><rect x="279.1" y="178" width="25.8" height="30" fill="#3b6b8a"/><rect x="306.4" y="178" width="94.0" height="30" fill="#16a34a"/><text x="354.1" y="198.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="JetBrains Mono, ui-monospace, monospace">7</text><text x="409.8" y="198.0" font-size="13" fill="#141c25" text-anchor="start" font-weight="700" font-family="JetBrains Mono, ui-monospace, monospace">17</text></svg></div><figcaption>Illustrative distribution of automated test catches per month across a multi-asset Indian research warehouse, preventing downstream model contamination.</figcaption></figure>
+<aside class="cta"><span class="eyebrow">Talk to us</span><h3>Hardening your research or quant data warehouse?</h3><p>Goldfib Capital designs automated dbt testing suites, corporate-action validation layers, and reliable market-data pipelines for investment funds and research desks.</p><div class="cta-row"><a class="btn" href="/blog/walkthrough/" data-walkthrough-open>Get your personalised research report →</a><a class="btn ghost" href="https://cal.com/parth-khanna-1/30min" data-cal-open="article-mid">Book a 30-minute call →</a><a class="cta-mail" href="mailto:partners@goldfibcapital.in?subject=Financial%20data%20quality%20%26%20dbt%20enquiry&amp;body=Hi%20Goldfib%20team%2C%0A%0AI%20read%20%22Data%20Quality%20Testing%20with%20dbt%20for%20Financial%20Pipelines%20and%20Quant%20Research%22%20and%20would%20like%20to%20talk%20about%3A%0A%0A-%20%0A%0AName%20/%20organisation%3A%0A">or send an enquiry</a><span class="cta-note">A real person replies within one working day. No sales sequence.</span></div></aside><h2 id="writing-singular-sql-tests-for-financial-invariants">Writing Singular SQL Tests for Financial Invariants</h2>
+<p>Standard schema tests cannot verify domain-specific financial truths. Singular dbt tests live as plain SQL files under <code>tests/</code> and pass only when the query returns <strong>zero failing rows</strong>. That simplicity lets quantitative analysts express accounting identities and market-microstructure invariants directly in readable SQL.</p>
+<pre><code>-- tests/assert_no_unexplained_price_jump.sql
+select
+    p.isin,
+    p.trade_date,
+    p.prev_adj_close,
+    p.adj_close,
+    (p.adj_close / p.prev_adj_close) - 1.0 as daily_ret
+from {{ ref('fct_equity_prices_adj') }} p
+left join {{ ref('dim_corporate_actions') }} ca
+  on p.isin = ca.isin
+ and p.trade_date = ca.ex_date
+where p.prev_adj_close &gt; 0
+  and abs((p.adj_close / p.prev_adj_close) - 1.0) &gt; 0.25
+  and ca.isin is null
+</code></pre>
+<p>Equally valuable singular tests include checking that quarterly balance sheets satisfy <code>abs(total_assets - (total_liabilities + total_equity)) &lt; 0.5</code> (allowing minor rounding) and confirming that options implied volatility tables exclude zero-bid stale contracts outside market hours.</p>
+<figure class="viz"><div class="viz-title">Illustrative downstream pipeline incident rate before and after dbt rollout</div><div class="viz-scroll"><svg viewBox="0 0 720 340" role="img" aria-label="Illustrative downstream pipeline incident rate before and after dbt rollout" style="min-width:520px"><title>Illustrative downstream pipeline incident rate before and after dbt rollout</title><line x1="60" x2="600" y1="300.0" y2="300.0" stroke="rgba(20,28,37,.08)"/><text x="52.0" y="304.0" font-size="11" fill="#718096" text-anchor="end" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">0</text><line x1="60" x2="600" y1="213.3" y2="213.3" stroke="rgba(20,28,37,.08)"/><text x="52.0" y="217.3" font-size="11" fill="#718096" text-anchor="end" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">5</text><line x1="60" x2="600" y1="126.7" y2="126.7" stroke="rgba(20,28,37,.08)"/><text x="52.0" y="130.7" font-size="11" fill="#718096" text-anchor="end" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">10</text><line x1="60" x2="600" y1="40.0" y2="40.0" stroke="rgba(20,28,37,.08)"/><text x="52.0" y="44.0" font-size="11" fill="#718096" text-anchor="end" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">15</text><text x="60.0" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M1</text><text x="137.1" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M2</text><text x="214.3" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M3</text><text x="291.4" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M4</text><text x="368.6" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M5</text><text x="445.7" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M6</text><text x="522.9" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M7</text><text x="600.0" y="320.0" font-size="11" fill="#4a5568" text-anchor="middle" font-weight="400" font-family="JetBrains Mono, ui-monospace, monospace">M8</text><path d="M60.0,57.3 L137.1,92.0 L214.3,109.3 L291.4,74.7 L368.6,126.7 L445.7,144.0 L522.9,161.3 L600.0,178.7" fill="none" stroke="#1a2f4a" stroke-width="3" stroke-dasharray="6 5" stroke-linejoin="round"/><circle cx="600.0" cy="178.7" r="4" fill="#1a2f4a"/><text x="609.0" y="182.7" font-size="12" fill="#1a2f4a" text-anchor="start" font-weight="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">Manual QA Incidents 7</text><path d="M60.0,57.3 L137.1,144.0 L214.3,213.3 L291.4,248.0 L368.6,265.3 L445.7,282.7 L522.9,282.7 L600.0,282.7" fill="none" stroke="#c9a961" stroke-width="2.2" stroke-linejoin="round"/><circle cx="600.0" cy="282.7" r="4" fill="#c9a961"/><text x="609.0" y="286.7" font-size="12" fill="#c9a961" text-anchor="start" font-weight="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">With dbt Test Gates 1</text></svg></div><figcaption>Illustrative monthly count of data defects escaping into published equity memos or backtests following phased dbt test deployment.</figcaption></figure>
+<div class="callout warn">
+<div class="callout-title">Never silence failing tests to hit deadlines</div>
+<p>Adding temporary overrides like <code>where trade_date != '2026-10-14'</code> hides real defects inside git history and erodes trust in the entire warehouse. When a legitimate market event triggers a warning—such as an exceptional circuit move or delayed filing restatement—log an explicit reviewed entry in an <code>exceptions_seed.csv</code> table with owner sign-off and expiry date.</p>
+</div>
+<h2 id="deploying-circuit-breaker-orchestration-in-production">Deploying Circuit-Breaker Orchestration in Production</h2>
+<p>Embed <code>dbt build</code> inside your scheduler (Airflow, Dagster, or Prefect) so downstream tasks wait strictly for test completion. When any <code>error</code>-severity test fails, the DAG halts dependent valuation, risk, and <a href="/blog/custom-backtesting-engine-python-nse/">backtesting engine runs</a> immediately, dispatches a concise Slack or email alert naming the failing SQL file and offending row count, and preserves the prior clean mart table for read-only continuity. That simple circuit breaker turns silent data risk into managed, auditable engineering operations.</p>
+<h2 id="designing-ownership-alerting-and-test-runtime-budgets">Designing Ownership, Alerting, and Test Runtime Budgets</h2>
+<p>As a financial warehouse scales beyond fifty staging and mart tables, poorly written dbt suites can balloon into sluggish 20-minute runs that delay morning market-open briefs. Keep test execution crisp and actionable by tagging checks into fast critical-path gates (<code>tag:pre_open</code>) versus heavier historical reconciliation sweeps (<code>tag:weekend_audit</code>).</p>
+<p>Follow three operational habits that sustain high signal-to-noise across research engineering teams:</p>
+<ul>
+<li><strong>Partition incremental checks</strong>: Validate only the trailing five trading days on daily bhavcopy runs while scheduling full-history integrity sweeps once per week—cutting warehouse compute bills sharply without sacrificing protection.</li>
+<li><strong>Route alerts by owner</strong>: Tag every YAML model file with an owning analyst or engineer so broken XBRL parsers page data engineering while unusual fundamental restatements notify sector research directly.</li>
+<li><strong>Track test-failure history</strong>: Persist dbt run-results artifacts inside a dedicated audit table to spot chronic vendor quality regressions—giving procurement desks concrete SLA evidence when evaluating competing market-data providers.</li>
+</ul>
+<p>Treating data tests as first-class production code ensures investment teams trust the numbers appearing inside every morning dashboard, automated memo, and quantitative backtest.</p>
+    <section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Why isn&#x27;t Python unit testing enough for financial data pipelines?</summary><p>Python unit tests validate code logic on small synthetic fixtures, not live production datasets. Financial data breaks in production because vendors change column units, duplicate records after holiday corrections, or restate historical financials retroactively. dbt tests run directly against real warehouse tables after every ingestion load.</p></details><details><summary>What custom dbt tests matter most for Indian equity market data?</summary><p>Essential custom tests enforce OHLC invariants (`high &gt;= open`, `high &gt;= close`, `low &lt;= open`, `low &lt;= close`), non-negative trading volume, balance-sheet identity checks (`assets = liabilities + equity` within rounding tolerance), and unannounced overnight price-jump alerts exceeding 25% without a matching corporate action row.</p></details><details><summary>Should a failing dbt warning always stop downstream jobs?</summary><p>Use severity tiers deliberately. Set `severity: error` for structural failures like duplicate `(symbol, trade_date)` primary keys or broken balance-sheet identities so downstream models halt immediately. Use `severity: warn` for soft statistical anomalies—such as unusually thin volume or wide spread spikes—that require analyst inspection rather than blocking the entire morning pipeline.</p></details></section>
+    <section class="sources" id="sources"><h2>Sources &amp; references</h2><ul><li><a href="https://docs.getdbt.com" target="_blank" rel="noopener">dbt Documentation — Data Tests &amp; Source Freshness</a></li><li><a href="https://www.nseindia.com" target="_blank" rel="noopener">NSE India — Corporate Actions &amp; Bhavcopy Specifications</a></li><li><a href="https://docs.python.org" target="_blank" rel="noopener">Python Documentation — Data Validation Best Practices</a></li></ul></section>
+    <aside class="cta cta-end"><span class="eyebrow">Work with Goldfib</span><h3>Hardening your research or quant data warehouse?</h3><p>Goldfib Capital designs automated dbt testing suites, corporate-action validation layers, and reliable market-data pipelines for investment funds and research desks.</p><div class="cta-row"><a class="btn" href="/blog/walkthrough/" data-walkthrough-open>Get your personalised research report →</a><a class="btn ghost" href="https://cal.com/parth-khanna-1/30min" data-cal-open="article-end">Book a 30-minute call →</a><a class="cta-mail" href="mailto:partners@goldfibcapital.in?subject=Financial%20data%20quality%20%26%20dbt%20enquiry&amp;body=Hi%20Goldfib%20team%2C%0A%0AI%20read%20%22Data%20Quality%20Testing%20with%20dbt%20for%20Financial%20Pipelines%20and%20Quant%20Research%22%20and%20would%20like%20to%20talk%20about%3A%0A%0A-%20%0A%0AName%20/%20organisation%3A%0A">or send an enquiry</a><span class="cta-note">A real person replies within one working day. No sales sequence.</span></div></aside>
+    <section class="related"><h2>Keep reading in Research Automation</h2><p class="rel-hub-link"><a href="/blog/topic/automation/">Browse the complete Research Automation hub →</a></p><div class="rel-grid"><a class="rel" href="/blog/ai-investment-research-automation-india/"><span class="eyebrow">Research Automation</span><b>Automating Investment Research: What AI Can (and Can&#x27;t) Do for an Indian Research Desk</b><span class="muted">A task-by-task map of what AI can automate in equity research, from filings and transcripts to models, and whe…</span></a><a class="rel" href="/blog/ai-agent-workflows-investment-research-desk/"><span class="eyebrow">Research Automation</span><b>AI Agent Workflows for an Institutional Investment Research Desk</b><span class="muted">Architect multi-step AI agent workflows for an investment research desk with deterministic tools, human checkp…</span></a><a class="rel" href="/blog/corporate-action-split-bonus-price-adjuster/"><span class="eyebrow">Research Automation</span><b>Adjusting Indian Equity Prices for Splits, Bonuses, Rights, and Demergers in SQL and Python</b><span class="muted">Compute exact backward-adjusted Indian stock prices and volumes for splits, bonuses, rights issues, and demerg…</span></a><a class="rel" href="/blog/global-macro-investing-guide-indian-investors/"><span class="eyebrow">Global Markets &amp; Cross-Border</span><b>Global Macro Investing for Indian Investors: A Family Office Playbook</b><span class="muted">An institutional playbook connecting US rates, dollar liquidity, oil, gold, bond indices, and INR hedging for …</span></a><a class="rel" href="/blog/indian-banking-sector-analysis-nim-casa-slippage/"><span class="eyebrow">India Sector Playbooks</span><b>How to Analyse Indian Banks: NIM, CASA, Slippage, Credit Cost and P/B Valuation</b><span class="muted">Institutional framework for Indian banking sector analysis: Net Interest Margin, CASA ratio, fresh slippage, c…</span></a></div></section>
+  </article>
+</div>
+</main>
+<footer><div class="container"><div class="foot"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Goldfib <span>Capital</span></a><nav><a href="/#what">What we do</a><a href="/blog/">Research</a><a href="/feed.xml">RSS</a><a href="/contact/">Contact</a></nav><span>© 2026 Goldfib Capital</span></div><p class="disclaimer"><b>Disclaimer:</b> Goldfib Capital provides information and insights for educational purposes only. We are not registered with SEBI as an investment advisor, research analyst, portfolio manager, or any other regulated entity. Nothing here is investment advice or a recommendation to buy, sell or hold any financial instrument. Figures marked illustrative are worked examples, not forecasts. Regulations and tax rules change; verify current rules with the regulator or a qualified professional before acting.</p></div></footer>
+</body>
+</html>
